@@ -18,7 +18,7 @@
 | Configuration Drive (structure, secrets) | **Testé** | validation locale uniquement |
 | Connexion Google Drive MCP | **Non testée / non configurée** | URL et authentification à fournir (`docs/DRIVE_MCP.md`) |
 | Test sur un chapitre réel de bout en bout | **Non fait** | à faire avec un vrai chapitre |
-| CI GitHub Actions (tests à chaque push) | **À confirmer par un run** | fichier validé et étapes rejouées localement ; résultat réel visible dans l'onglet Actions |
+| CI GitHub Actions (tests à chaque push) | **Testé** | run GitHub Actions réussi sur `setup/socle-initial` (33 s, 73 tests) le 2026-12-09 |
 | Formulaire d'issue « Nouvelle séquence » | **Structure testée** | affichage dans GitHub non vérifié ; actif seulement après fusion dans main |
 | Workflow `sequence-issue.yml` (Claude Code depuis une issue) | **Non testé** | exige l'app Claude, un secret, des droits Actions ; voir `docs/GITHUB.md` |
 | `/mission` guidée (questions à choix) | **Non testée** | texte de la commande modifié, jamais exécuté dans Claude Code |
