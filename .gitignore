@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
+# Secrets et configuration locale (ne jamais committer)
+.env
+.env.*
+!.env.example
+.mcp.json
+config/drive.local.json
+*.token
+*credentials*.json
+# Données de missions (aucune donnée d'élève dans le dépôt)
+data/
+*.sqlite
+*.sqlite3
+*.db
+# Productions locales
+workspace/*
+!workspace/.gitkeep

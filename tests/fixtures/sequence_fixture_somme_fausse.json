@@ -1,0 +1,95 @@
+{
+  "seqs": [
+    {
+      "id": "seq0001",
+      "nom": "FIXTURE de test - Les divisions",
+      "niveau": "6ème",
+      "classe": "6ème TEST",
+      "boRef": "Fixture de test (aucune référence réelle au BO)",
+      "bo": "- Fixture : contenu de test",
+      "capacites": "- Fixture : capacité de test",
+      "cadre": "## Cadre\n2 séances (fixture)",
+      "reco": "Fixture"
+    }
+  ],
+  "seances": [
+    {
+      "id": "sea0001",
+      "seq": "seq0001",
+      "numero": 1,
+      "nom": "Séance 1",
+      "date": "2026-12-10",
+      "duree": "55",
+      "objectifs": "o",
+      "prereq": "p",
+      "objFin": "f",
+      "travail": "t",
+      "statut": "prete",
+      "comp": [
+        "Calculer"
+      ],
+      "phases": [
+        {
+          "duree": "10",
+          "nom": "Phase",
+          "contenu": "c",
+          "comment": "k",
+          "mode": "a",
+          "support": "s",
+          "modalites": "m"
+        },
+        {
+          "duree": "45",
+          "nom": "Phase",
+          "contenu": "c",
+          "comment": "k",
+          "mode": "a",
+          "support": "s",
+          "modalites": "m"
+        }
+      ],
+      "imgs": []
+    },
+    {
+      "id": "sea0002",
+      "seq": "seq0001",
+      "numero": 2,
+      "nom": "Séance 2",
+      "date": "2026-12-10",
+      "duree": "55",
+      "objectifs": "o",
+      "prereq": "p",
+      "objFin": "f",
+      "travail": "t",
+      "statut": "prete",
+      "comp": [
+        "Calculer"
+      ],
+      "phases": [
+        {
+          "duree": "20",
+          "nom": "Phase",
+          "contenu": "c",
+          "comment": "k",
+          "mode": "a",
+          "support": "s",
+          "modalites": "m"
+        },
+        {
+          "duree": "45",
+          "nom": "Phase",
+          "contenu": "c",
+          "comment": "k",
+          "mode": "a",
+          "support": "s",
+          "modalites": "m"
+        }
+      ],
+      "imgs": [],
+      "type": "eval",
+      "compEval": [
+        "Calculer"
+      ]
+    }
+  ]
+}
