@@ -1,0 +1,22 @@
+{
+  "_doc": "Identifiants de dossiers Google Drive (extraits de SKILL.md ; ce ne sont pas des secrets). Aucune authentification ici : voir docs/DRIVE_MCP.md. Copier en config/drive.local.json (ignoré par git) pour personnaliser.",
+  "dossiers": {
+    "maths": "1f1icxdQmsTeAKJsa7Kn9W1_CsPaaiC97",
+    "ressources_officielles": "1nswwsXrbri-Y99p_L24Q06kAR12cU0X4",
+    "6eme": "1UJQyFv0JQ2T84X3G2B6EdTALyAskGZ5i",
+    "5eme": "1Nr-4Z0hfT6S3uZMsYBMFgstW0MdUFcnu",
+    "3eme": "11REQMRaXjzrzFequOC0EZP6a1uKuEMi5",
+    "1ere_tc": "1d_EG1gtquOGlv16B4GLKHJyRAH4FxLwb",
+    "modeles": "110lmhG-0KdXtgHhvcnEfbU9uNHUOtb7n",
+    "manuels_scolaires": "1E2DdjZ17sJ1JhMw2uLeG_1hU2ky1hX3m"
+  },
+  "regles": {
+    "originaux": "lecture_seule",
+    "ecriture": "nouveaux_fichiers_uniquement",
+    "outils_attendus": [
+      "search_files",
+      "read_file_content",
+      "download_file_content"
+    ]
+  }
+}

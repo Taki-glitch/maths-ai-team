@@ -1,0 +1,12 @@
+{
+  "_doc": "MODÈLE. Copier en .mcp.json (ignoré par git) et remplacer les valeurs <...>. Ne jamais écrire de jeton en clair : utiliser ${VARIABLE} (variable d'environnement). Voir docs/DRIVE_MCP.md.",
+  "mcpServers": {
+    "google-drive": {
+      "type": "http",
+      "url": "<URL_DU_SERVEUR_MCP_GOOGLE_DRIVE>",
+      "headers": {
+        "Authorization": "Bearer ${GDRIVE_MCP_TOKEN}"
+      }
+    }
+  }
+}
