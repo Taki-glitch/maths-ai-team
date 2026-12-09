@@ -17,7 +17,9 @@ Tout repose sur le skill original **`agents-prof-maths.skill`**, conservé intac
 | `db/schema.sql` | Schéma SQLite |
 | `config/`, `.mcp.json.example` | Préparation Drive MCP (sans secret) |
 | `tests/` | Tests automatisés (`pytest`) |
-| `docs/` | `INSTALL`, `USAGE`, `ARCHITECTURE`, `DRIVE_MCP`, `AUDIT`, `STATUS` |
+| `.github/` | CI (tests à chaque push), formulaire « Nouvelle séquence », workflow Claude Code |
+| `sequences/` | Livrables des missions |
+| `docs/` | `INSTALL`, `USAGE`, `GITHUB`, `ARCHITECTURE`, `DRIVE_MCP`, `AUDIT`, `STATUS` |
 
 ## Démarrage rapide
 
@@ -27,7 +29,7 @@ python -m maths_ai_team doctor
 pytest
 ```
 
-Puis, dans Claude Code : `/mission 6ème | Les divisions | 5`.
+Puis, dans Claude Code : `/mission` (questions guidées) ou `/mission 6ème | Les divisions | 5`. Mise en route GitHub : [`docs/GITHUB.md`](docs/GITHUB.md).
 
 ## État réel
 

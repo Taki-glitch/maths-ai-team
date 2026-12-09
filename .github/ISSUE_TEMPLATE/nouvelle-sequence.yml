@@ -1,0 +1,39 @@
+name: Nouvelle séquence
+description: Demander à Claude de préparer une séquence complète pour un chapitre.
+title: "Séquence : "
+labels: ["sequence"]
+body:
+  - type: dropdown
+    id: niveau
+    attributes:
+      label: Niveau
+      options: ["6ème", "5ème", "3ème", "1ère tronc commun"]
+    validations:
+      required: true
+  - type: input
+    id: chapitre
+    attributes:
+      label: Chapitre
+      placeholder: "Ex. Les divisions"
+    validations:
+      required: true
+  - type: input
+    id: nb_seances
+    attributes:
+      label: Nombre de séances
+      description: "Collège : 5 en général ; lycée : 3 grosses séances. Laisser vide pour le défaut."
+  - type: checkboxes
+    id: options
+    attributes:
+      label: Productions facultatives
+      options:
+        - label: Tâche complexe (cartes coup de pouce)
+        - label: Figures géométriques
+        - label: Cahier modèle
+        - label: Texte du cahier de textes
+        - label: Feuille de route (manuel scolaire)
+  - type: textarea
+    id: notes
+    attributes:
+      label: Précisions
+      description: "Dates, durées, contraintes, documents à réutiliser. Aucune donnée d'élève."

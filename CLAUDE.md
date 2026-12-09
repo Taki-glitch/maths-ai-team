@@ -7,7 +7,7 @@ Projet d'un enseignant de mathématiques (6ème, 5ème, 3ème, 1ère tronc commu
 - Ne pas remplacer les programmes (scripts) du professeur par du contenu inventé : on les appelle, on ne les réécrit pas.
 - Ne jamais déclarer une fonctionnalité opérationnelle sans test passé ; l'état réel est dans `docs/STATUS.md`.
 - Aucun secret, jeton ni identifiant d'accès dans le dépôt. Aucune donnée d'élève (noms, notes).
-- Pas d'automatisation permanente (cron, planification) à ce stade.
+- Pas d'automatisation permanente (cron, planification) à ce stade. La CI sur push et le formulaire d'issue, demandés par le professeur, sont autorisés.
 - Un commit après chaque phase validée (tests verts).
 
 ## Pour travailler
