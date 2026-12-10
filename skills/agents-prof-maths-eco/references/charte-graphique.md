@@ -37,15 +37,15 @@ Documents harmonisés, lisibles, imprimables en noir et blanc, modifiables dans 
 | caractères `Mot cle`, `Mot a trou` | mot-clé marine ; mot à compléter rouge (cours à trous) |
 
 ## Cartes coup de pouce (à découper)
-Bloc `:::cartes` (une carte par ligne `couleur | titre | texte`, couleurs `jaune orange rouge vert bleu violet`), rendu en cartes colorées numérotées (« Carte 1 · titre »), 2 par ligne, à découper :
+Modèle : cartes « Coup de pouce » du prof (tâche « Un miel bio »). Bloc `:::cartes`, une carte par ligne :
+`couleur | Thème | Texte (paragraphes séparés par //) | ➔ Action à faire | Pied (facultatif)`
 ```
 :::cartes
-jaune | Je comprends | Reformule l'énoncé avec tes mots.
-orange | Je choisis | Quelle propriété du cours peux-tu utiliser ?
-vert | Je calcule | Pose chaque étape.
+bleu | L'échelle | Regarde la flèche **échelle : 6 km**. // Mesure-la à la règle. | ➔ Combien de km représente 1 cm ? | Mission : Pense à remettre la carte après usage
+vert | Les cultures | Les ruches sont à **plus de 1,5 km** des cultures. | ➔ Trace les cercles au compas.
 :::
 ```
-Progression par couleur : jaune = comprendre, orange = choisir l'outil, vert = première étape, bleu = vérifier, rouge = rédiger, violet = aller plus loin. Pas de « | » dans le texte. Le sens est porté par le numéro et le titre, pas par la couleur seule. Les cartes forment une feuille à part (« cartes à découper », imprimée en couleur ou non) distribuée à la demande.
+Rendu : cadre en pointillés (2 cartes par ligne), en-tête teinté « COUP DE POUCE N° i » + étiquette du thème, texte (gras possible, formules `$...$`), encadré d'action à barre colorée, pied discret. Couleurs : `jaune orange rouge vert bleu violet` ; une couleur par thème (l'échelle, les cultures, les usines, conclure…). Numéro + thème portent le sens, pas la couleur seule. Une action courte par carte, qui dit quoi faire, sans donner la réponse. Pas de « | » dans le texte. Feuille à part, à découper, distribuée à la demande.
 
 Titre : champs `title` et `subtitle` du bloc YAML en tête. Sections : `#`, `##`, `###`.
 

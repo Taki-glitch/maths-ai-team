@@ -251,9 +251,9 @@ def test_md_to_docx_cartes_et_entete(tmp_path):
     xml = doc.element.xml
     for fond in ("FFF6CC", "DDF3E4", "DCE9FA"):
         assert fond in xml, fond
-    assert "{jaune}" not in xml and "Carte 1" in xml and "Carte 3" in xml
+    assert "{jaune}" not in xml and "COUP DE POUCE N° 1" in xml and "COUP DE POUCE N° 3" in xml
     tbl = doc.tables[0]
-    assert len(tbl.rows) == 2 and tbl.rows[0].cells[0].text.startswith("Carte 1")
+    assert len(tbl.rows) == 2 and tbl.rows[0].cells[0].text.startswith("COUP DE POUCE N° 1")
     # sans l'option : pas de bandeau
     out2 = tmp_path / "d.docx"
     subprocess.run([sys.executable, "-I", script, str(md), str(out2)], check=True, capture_output=True)
