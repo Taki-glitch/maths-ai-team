@@ -1,0 +1,32 @@
+Commande : python3 -I skills/agents-prof-maths/scripts/validate_seq_json.py workspace/20261209-220841-6eme-les-divisions/11-createdocmaths.json
+Date : 2026-12-10
+
+AVERTISSEMENT : seances[0] (n°1).date manquant ou vide.
+AVERTISSEMENT : seances[1] (n°2).date manquant ou vide.
+AVERTISSEMENT : seances[2] (n°3).date manquant ou vide.
+AVERTISSEMENT : seances[3] (n°4).date manquant ou vide.
+AVERTISSEMENT : seances[4] (n°5).date manquant ou vide.
+AVERTISSEMENT : seances[5] (n°6).date manquant ou vide.
+
+0 erreur(s), 6 avertissement(s) ; 6 séance(s).
+Code de sortie : 0
+
+Sommes des durées de phases (recalculées) :
+  S1 : 8 + 15 + 10 + 17 + 5 = 55 min (duree = 55)
+  S2 : 8 + 13 + 12 + 17 + 5 = 55 min (duree = 55)
+  S3 : 8 + 15 + 10 + 17 + 5 = 55 min (duree = 55)
+  S4 : 8 + 15 + 10 + 17 + 5 = 55 min (duree = 55)
+  S5 : 8 + 12 + 8 + 22 + 5 = 55 min (duree = 55)
+  S6 : 3 + 50 + 2 = 55 min (duree = 55)
+
+Contrôle hors programme : python3 -I skills/agents-prof-maths/scripts/check_hors_programme.py 6eme_divisions 11-createdocmaths.json
+[NON LISTÉ] « diviseur décimal » — Division par un décimal : non listée en 6ème (diviseur entier < 10 pour les décimaux).
+    …ge quotidien en cycle 3.\n- Hors programme 6ème : diviseur décimal ; division euclidienne avec un diviseur supérieur…
+[NON LISTÉ] « PGCD » — PGCD et algorithme d'Euclide : non listés en 6ème.
+    …male posée par un entier supérieur ou égal à 10 ; PGCD ; critères de divisibilité autres que par 2, 5, 1…
+Code de sortie : 1
+Analyse : les 2 alertes sont dans le champ reco (liste de vigilance « Hors programme 6ème »), faux positifs comme dans 05-plan-sequence.md ; aucun contenu élève concerné.
+
+Avertissements date : dates non fournies, laissées vides (à compléter par le professeur).
+cov et couv : laissés vides (identifiants des items du BO dans CreateDocMaths inconnus).
+boRef : « BOENJS du 17 avril 2025 », sans numéro (non attesté).
