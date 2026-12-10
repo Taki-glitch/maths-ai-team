@@ -6,7 +6,7 @@
 ## Sortie
 1. **Énoncé** élève : situation, documents (texte, tableau, schéma), question finale ouverte, production attendue (rédaction, poster, vidéo courte…). Chemin non indiqué.
 2. **Analyse a priori** : démarches possibles, notions, compétences, erreurs et blocages attendus.
-3. **Cartes coup de pouce** : 3-5 niveaux progressifs (reformuler, schématiser, choisir un outil, première étape, étape suivante), distribuées à la demande.
+3. **Cartes coup de pouce** (bloc `:::cartes`, couleurs jaune/orange/vert/bleu/rouge, feuille à part à découper) : 3-5 niveaux progressifs (reformuler, schématiser, choisir un outil, première étape, étape suivante), distribuées à la demande.
 4. **Corrigé** (une ou plusieurs solutions) + critères de réussite.
 5. **Grille d'évaluation** par compétence (4 niveaux) avec observables.
 6. **Organisation coopérative** (groupe), contrôlée par la grille « Ma séance est-elle coopérative ? » :

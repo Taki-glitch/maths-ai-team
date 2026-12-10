@@ -9,7 +9,7 @@ le Markdown écrit par les agents ne change pas, seul le rendu change.
 
 Principes v2 : titre sans aplat marine (moins d'encre, plus lisible), interlignage 1,15,
 encadrés plus aérés avec barre colorée, parcours Vert/Bleu/Rouge en teinte claire + barre
-(lisibles en noir et blanc), tableaux avec marges internes, pied « Page N / M ».
+(lisibles en noir et blanc), tableaux avec marges internes.
 """
 import sys
 
@@ -157,31 +157,14 @@ def build(out):
             mar.append(e)
         tblPr.append(mar)
 
-    # En-tête (texte remplacé par md_to_docx) et pied « Page N / M »
+    # Pas d'en-tête ni de pied de page (demande du professeur) : seul le bandeau Nom/Prénom
+    # des évaluations est ajouté par md_to_docx.py.
     sec = doc.sections[0]
-    hp = sec.header.paragraphs[0] if sec.header.paragraphs else sec.header.add_paragraph()
-    hp.text = "Mathématiques"
-    for r in hp.runs:
-        r.font.size, r.font.name = Pt(9), o.FONT
-        r.font.color.rgb = o.rgb(GRIS_BLEU)
-    o.set_border(hp._p.get_or_add_pPr(), "bottom", "B7C7DD", size=6, space=3)
-    # style « Footer » : le résultat des champs PAGE/NUMPAGES hérite de la taille et de la couleur
-    try:
-        fst = o.get_style(doc, "Footer")
-    except KeyError:
-        fst = doc.styles.add_style("Footer", WD_STYLE_TYPE.PARAGRAPH)
-        fst.base_style = o.get_style(doc, "Normal")
-    fst.font.size, fst.font.name = Pt(9), o.FONT
-    fst.font.color.rgb = o.rgb("666666")
-    fp = sec.footer.paragraphs[0] if sec.footer.paragraphs else sec.footer.add_paragraph()
-    fp.style = fst
-    fp.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    for txt, field in (("Page ", None), (None, "PAGE"), (" / ", None), (None, "NUMPAGES")):
-        r = fp.add_run(txt or "")
-        r.font.size = Pt(9)
-        r.font.color.rgb = o.rgb("666666")
-        if field:
-            o.add_field(r, field)
+    for part in (sec.header, sec.footer):
+        part.is_linked_to_previous = False
+        for par in part.paragraphs:
+            for r in list(par.runs):
+                r._r.getparent().remove(r._r)
 
     doc.save(out)
 

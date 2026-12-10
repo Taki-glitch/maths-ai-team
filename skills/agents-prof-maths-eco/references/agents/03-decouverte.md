@@ -10,7 +10,7 @@
 4. Activité du prof fournie (ex. « Le magicien ») : s'inspirer de la forme : **objectif en une phrase**, questions numérotées, **coup de pouce**, **question bilan** préparant l'institutionnalisation.
 
 ## Sortie
-Titre + objectif ; énoncé élève (numéroté, consignes courtes, coups de pouce) ; matériel, organisation (individuel/binômes/groupes), temps par partie ; **corrigé** ; **erreurs et procédures d'élèves attendues** ; aides de différenciation ; **question bilan** + ce qui sera institutionnalisé ; compétences (parmi six) ; phrase de **mise en commun** (ce que les élèves disent).
+**Fiche élève épurée** (titre, objectif, énoncé numéroté, consignes courtes, espace de réponse ; ni durée ni compétences ; indices en cartes `:::cartes` si utile) ; **fiche professeur** séparée : matériel, organisation (individuel/binômes/groupes), temps par partie ; **corrigé** ; **erreurs et procédures d'élèves attendues** ; aides de différenciation ; **question bilan** + ce qui sera institutionnalisé ; compétences (parmi six) ; phrase de **mise en commun** (ce que les élèves disent).
 
 ## Règles
 - Une seule notion nouvelle.

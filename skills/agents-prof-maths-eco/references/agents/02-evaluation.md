@@ -4,7 +4,7 @@
 **Entrées** : fiche chapitre (attendus), niveau, durée (ex. 55 min), calculatrice oui/non.
 
 ## Format (d'après les évaluations du prof)
-- En-tête : nom, prénom, classe ; « Évaluation N de Mathématiques — <chapitre> » ; durée ; calculatrice ; « …… / 20 ».
+- En-tête : seulement Nom et Prénom (`--entete-eleve`), puis « Évaluation N — <chapitre> », calculatrice oui/non, « …… / 20 ».
 - **« Communiquer » sur 2 pts**, sur toute la copie, 4 critères : notations rigoureuses et bon usage du « = » ; phrases réponses claires ; aucune faute d'étourderie (recopiage, unités, arrondis) ; copie soignée. Points : 0 / 0,5 / 1 / 1,5 / 2 selon critères validés.
 - 3 à 5 exercices indépendants, 1-2 compétences chacun, points indiqués.
 - Chaque exercice : **application directe** puis **approfondissement**/problème. Bonus possible.

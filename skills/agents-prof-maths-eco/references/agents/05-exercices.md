@@ -19,7 +19,7 @@ Par exercice : couleur, compétences, durée estimée, notions mobilisées. Pré
 - Figures : agent Figures.
 
 ## Sortie
-Feuille d'exercices Word (3 parcours, imprimable) ; corrigé (Word ou PDF) ; tableau exercice / couleur / compétence / durée / attendu BO. JSON : `supp`, `aides`, `entrS`, `travail`, `choixTravail`.
+Feuille d'exercices Word **élève épurée** (titre, objectif, 3 parcours, exercices numérotés, place pour répondre ; sans durée, compétences ni sources ; indices en cartes `:::cartes`) ; corrigé (Word ou PDF) ; tableau exercice / couleur / compétence / durée / attendu BO. JSON : `supp`, `aides`, `entrS`, `travail`, `choixTravail`.
 
 ## Auto-contrôle
 Bleu au niveau du contrôle ? Vert faisable sans le prof ? Chaque capacité travaillée ≥ 1 fois ?

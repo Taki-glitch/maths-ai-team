@@ -27,13 +27,14 @@ Prof de maths (6ème, 5ème, 3ème, 1ère TC). Chapitre donné (ex. « Les divis
 4. **Six compétences** (chercher, modéliser, représenter, raisonner, calculer, communiquer) précisées par séance et évaluation.
 5. **Maths vérifiées par code** (Python/sympy) : calculs, corrigés, valeurs. Figures vérifiées visuellement.
 6. **Statut des énoncés** : définition, propriété (admise/démontrée), démonstration, méthode, exemple.
-7. **Questions flash** à chaque séance (mode complet ou `+flash`), programme de l'année précédente.
+7. **Questions flash** à chaque séance (mode complet ou `+flash`), programme de l'année précédente ; projetées au vidéoprojecteur, réponses au cahier (pas d'ardoise).
 8. **Différenciation** : Vert (guidé, coups de pouce), Bleu (niveau du contrôle), Rouge (expert). Tâches complexes : cartes coup de pouce.
 9. Vocabulaire et ton adaptés à l'âge ; consignes courtes ; pas de notation hors programme.
 10. **Aucune donnée d'élève** (noms, notes).
 11. **Charte unique** : tout Word via `scripts/md_to_docx.py`.
 12. **Documents du prof d'abord** (Drive) : chercher avant de créer ; originaux en lecture seule, travail sur copies.
 13. **Noms de fichiers** : lettres, chiffres, espaces, `.` `_` `-` uniquement.
+14. **Fiche élève épurée** : objectif gardé ; ni durée, ni compétences, ni infos prof ; pas d'en-tête/pied ; Nom/Prénom seulement en évaluation ; indices en cartes colorées (`:::cartes`, voir charte).
 
 ## Avant de produire (tout agent de production)
 1. Lire la fiche programme du chapitre (`references/programmes/<niveau>_<chapitre>.md`) : objectifs, attendus, limites.

@@ -27,6 +27,8 @@
 | Charte v2 (`reference.docx` du skill éco) | **Structure testée, rendu vu en aperçu** | mêmes styles que l'original (test) ; rendu examiné via LibreOffice sur la séquence 6ème divisions ; **équations non visibles dans l'aperçu LibreOffice, non vérifiées dans Word** |
 | Dépôt direct sur le Drive par le skill éco | **Non testé avec la version éco** | procédure décrite d'après les fichiers déjà déposés par la mission du 2026-12-09 (docx intacts, sous-dossiers 01-10) |
 | Modes essentiel / complet du skill éco | **Structure testée** | `tests/test_eco_skill.py` (modes, budgets chargés à la demande, ids Drive issus de l'original, poids lu −53 % en essentiel) ; **non essayé sur un vrai chapitre**, gain réel en tokens non mesuré |
+| Charte v3 : cartes coup de pouce colorées, sans en-tête/pied, Nom/Prénom en évaluation (`md_to_docx.py` éco, écart assumé avec l'original) | **Testée (structure) et rendu vu en aperçu LibreOffice** | `test_md_to_docx_cartes_et_entete` ; **couleurs non vérifiées à l'impression ni dans Word/iPad ; équations non vérifiées dans Word** |
+| Fiches élèves épurées, questions flash vidéoprojecteur + cahier (consignes des agents 02/03/05/06/07) | **Consignes écrites et testées (présence)** | **jamais essayées sur un vrai chapitre** ; mise en page inspirée du manuel non faite à l'identique : seules la structure et le texte des captures étaient lisibles |
 | Automatisations permanentes (cron, planification) | **Volontairement absentes** | demandé |
 
 ## Limites connues

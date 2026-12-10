@@ -48,7 +48,9 @@ def test_routing_table_files_exist():
 
 
 def test_teacher_scripts_and_programmes_unchanged():
-    for name in ("md_to_docx.py", "validate_seq_json.py", "check_hors_programme.py"):
+    # md_to_docx.py est volontairement différent (cartes, pas d'en-tête/pied, bandeau Nom/Prénom) :
+    # voir test_md_to_docx_cartes_et_entete ; l'original reste intact (verify-skill).
+    for name in ("validate_seq_json.py", "check_hors_programme.py"):
         assert _sha(ECO / "scripts" / name) == _sha(SKILL_DIR / "scripts" / name), name
     for p in (SKILL_DIR / "references" / "programmes").iterdir():
         assert _sha(ECO / "references" / "programmes" / p.name) == _sha(p), p.name
@@ -222,3 +224,45 @@ def test_essential_mode_is_much_lighter_than_original_full():
            r / "charte-graphique.md", r / "programmes" / "00-principes.md", r / "programmes" / "6eme_divisions.md"] + [
         r / "agents" / f for f in ("01-programme-bo.md", "02-evaluation.md", "04-cours.md", "05-exercices.md", "09-relecteur.md")]
     assert _tokens(ess) < 0.55 * _tokens(orig)
+
+
+def test_md_to_docx_cartes_et_entete(tmp_path):
+    import subprocess
+    import sys
+
+    from docx import Document
+
+    md = tmp_path / "c.md"
+    md.write_text("# Titre\n\n:::cartes\njaune | Je comprends | Reformule.\nvert | Je calcule | Pose.\nbleu | Je vérifie | Plausible ?\n:::\n",
+                  encoding="utf-8")
+    script = str(ECO / "scripts" / "md_to_docx.py")
+    out = tmp_path / "c.docx"
+    r = subprocess.run([sys.executable, "-I", script, str(md), str(out), "--entete-eleve"], capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    doc = Document(str(out))
+    # aucun en-tête ni pied de page
+    sec = doc.sections[0]
+    assert not "".join(p.text for p in sec.header.paragraphs).strip()
+    assert not "".join(p.text for p in sec.footer.paragraphs).strip()
+    # bandeau : Nom et Prénom, pas de Classe
+    haut = doc.paragraphs[0].text
+    assert "Nom" in haut and "Prénom" in haut and "Classe" not in haut
+    # 3 cartes colorées, sans marqueur résiduel, 2 colonnes, pas de ligne d'en-tête vide
+    xml = doc.element.xml
+    for fond in ("FFF6CC", "DDF3E4", "DCE9FA"):
+        assert fond in xml, fond
+    assert "{jaune}" not in xml and "Carte 1" in xml and "Carte 3" in xml
+    tbl = doc.tables[0]
+    assert len(tbl.rows) == 2 and tbl.rows[0].cells[0].text.startswith("Carte 1")
+    # sans l'option : pas de bandeau
+    out2 = tmp_path / "d.docx"
+    subprocess.run([sys.executable, "-I", script, str(md), str(out2)], check=True, capture_output=True)
+    assert not Document(str(out2)).paragraphs[0].text.startswith("Nom")
+
+
+def test_consignes_eleve_epure_et_flash_projete():
+    flash = (ECO / "references" / "agents" / "06-questions-flash.md").read_text(encoding="utf-8")
+    assert "vidéoprojecteur" in flash and "cahier" in flash
+    assert "ardoise" not in flash.replace("pas d'ardoise", "").replace("jamais d'ardoise", "")
+    charte = (ECO / "references" / "charte-graphique.md").read_text(encoding="utf-8")
+    assert ":::cartes" in charte and "Fiche élève épurée" in charte and "sans en-tête ni pied" in charte
