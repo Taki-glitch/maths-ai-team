@@ -40,7 +40,7 @@ def main():
     print(f"{total:6d}  TOTAL (tout lu, cas pire théorique)\n")
 
     # Parcours : fichiers réellement lus selon la tâche (le routage fait la différence)
-    base = ["SKILL.md"]
+    base = ["SKILL.md", "references/livraison-drive.md"]  # la livraison Drive est lue à chaque tâche (absente de l'original : y est dans SKILL.md)
     parcours = {
         "Séquence complète 6ème (tous les agents)": base
         + ["references/niveaux.md", "references/fiche-chapitre.md", "references/style-prof.md",
@@ -54,6 +54,13 @@ def main():
         "Export JSON CreateDocMaths seul": base
         + ["references/agents/10-createdocmaths.md", "references/json-createdocmaths.md"],
     }
+    if "Mode essentiel" in (skill / "SKILL.md").read_text(encoding="utf-8") or "**Essentiel**" in (skill / "SKILL.md").read_text(encoding="utf-8"):
+        parcours["MODE ESSENTIEL : séquence 6ème (cours + exercices + évaluation)"] = base + [
+            "references/niveaux.md", "references/style-prof.md", "references/charte-graphique.md",
+            "references/agents/01-programme-bo.md", "references/agents/02-evaluation.md",
+            "references/agents/04-cours.md", "references/agents/05-exercices.md",
+            "references/agents/09-relecteur.md", "references/mode-essentiel.md",
+            "references/programmes/00-principes.md", "references/programmes/6eme_divisions.md"]
     for nom, rels in parcours.items():
         d = lire(skill, rels)
         print(f"{sum(d.values()):6d}  {nom}")

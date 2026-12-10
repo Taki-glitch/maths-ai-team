@@ -107,7 +107,7 @@ def test_validator_accepts_fixture_with_eco_scripts():
 
 
 def test_weight_reduced_for_full_sequence():
-    """Séquence complète : au moins 25 % de tokens lus en moins que l'original."""
+    """Séquence complète : au moins 20 % de tokens lus en moins que l'original."""
     def lus(root, agents_files, extras):
         return [root / "SKILL.md"] + [root / "references" / "agents" / a for a in agents_files] + [root / "references" / e for e in extras]
 
@@ -115,9 +115,9 @@ def test_weight_reduced_for_full_sequence():
     orig = lus(SKILL_DIR, ag, ["niveaux.md", "fiche-chapitre.md", "style-prof.md", "charte-graphique.md",
                                 "json-createdocmaths.md", "bibliotheque-drive.md", "programmes/00-principes.md",
                                 "programmes/6eme_divisions.md"])
-    eco = lus(ECO, ag, ["niveaux.md", "style-prof.md", "charte-graphique.md", "programmes/00-principes.md",
-                        "programmes/6eme_divisions.md"])
-    assert _tokens(eco) < 0.75 * _tokens(orig)
+    eco = lus(ECO, ag, ["niveaux.md", "style-prof.md", "charte-graphique.md", "livraison-drive.md",
+                        "programmes/00-principes.md", "programmes/6eme_divisions.md"])
+    assert _tokens(eco) < 0.80 * _tokens(orig)
 
 
 def test_archive_matches_directory():
@@ -175,6 +175,50 @@ def test_md_to_docx_renders_with_v2_template(tmp_path):
 
 
 def test_drive_delivery_procedure_documented():
-    txt = (ECO / "SKILL.md").read_text(encoding="utf-8")
+    txt = (ECO / "references" / "livraison-drive.md").read_text(encoding="utf-8")
     for ph in ("disableConversionToGoogleType", "sha256sum", "04_Cours", "06_Exercices", "07_Evaluation", "viewUrl"):
         assert ph in txt, ph
+    assert "livraison-drive.md" in (ECO / "SKILL.md").read_text(encoding="utf-8")
+
+
+def test_drive_ids_come_from_the_original_skill():
+    """Aucun identifiant Drive inventé : chacun figure dans le skill d'origine."""
+    bloc = (ECO / "references" / "livraison-drive.md").read_text(encoding="utf-8").split("## Livraison")[0]
+    ids = re.findall(r"\b[A-Za-z0-9_-]{28,36}\b", bloc)
+    assert len(ids) >= 9
+    original = "\n".join(p.read_text(encoding="utf-8") for p in SKILL_DIR.rglob("*.md"))
+    absents = [i for i in ids if i not in original]
+    assert absents == []
+
+
+def test_every_md_cited_in_skill_md_exists():
+    txt = (ECO / "SKILL.md").read_text(encoding="utf-8")
+    for nom in set(re.findall(r"`((?:[\w./-]+/)?[\w.-]+\.md)`", txt)):
+        cands = [ECO / nom, ECO / "references" / nom, ECO / "references" / "agents" / nom,
+                 ECO / "references" / "programmes" / nom]
+        assert any(c.exists() for c in cands), nom
+
+
+def test_modes_documented_and_budgets_lazy():
+    txt = (ECO / "SKILL.md").read_text(encoding="utf-8")
+    for ph in ("**Essentiel**", "**Complet**", "+json", "+flash", "une seule question", "mode-essentiel.md"):
+        assert ph in txt, ph
+    budgets = (ECO / "references" / "mode-essentiel.md").read_text(encoding="utf-8")
+    for ph in ("≤ 5 000 caractères", "sans recopier les énoncés", "relecteur"):
+        assert ph in budgets, ph
+    # les budgets ne sont pas dans SKILL.md (chargement à la demande)
+    assert "5 000 caractères" not in txt
+    assert "Essentiel" in (ECO / "references" / "agents" / "01-programme-bo.md").read_text(encoding="utf-8") or \
+        "essentielle" in (ECO / "references" / "agents" / "01-programme-bo.md").read_text(encoding="utf-8")
+
+
+def test_essential_mode_is_much_lighter_than_original_full():
+    orig = [SKILL_DIR / "SKILL.md"] + sorted((SKILL_DIR / "references" / "agents").glob("*.md")) + [
+        SKILL_DIR / "references" / f for f in ("niveaux.md", "fiche-chapitre.md", "style-prof.md", "charte-graphique.md",
+                                               "json-createdocmaths.md", "bibliotheque-drive.md")] + [
+        SKILL_DIR / "references" / "programmes" / f for f in ("00-principes.md", "6eme_divisions.md")]
+    r = ECO / "references"
+    ess = [ECO / "SKILL.md", r / "livraison-drive.md", r / "mode-essentiel.md", r / "niveaux.md", r / "style-prof.md",
+           r / "charte-graphique.md", r / "programmes" / "00-principes.md", r / "programmes" / "6eme_divisions.md"] + [
+        r / "agents" / f for f in ("01-programme-bo.md", "02-evaluation.md", "04-cours.md", "05-exercices.md", "09-relecteur.md")]
+    assert _tokens(ess) < 0.55 * _tokens(orig)

@@ -24,6 +24,9 @@ Fiche chapitre remplie (Markdown) + liste des sources.
 ## Auto-contrôle
 Chaque capacité citée existe dans le programme ; limites listées ; attendus vérifiables en évaluation.
 
+## Version essentielle (mode essentiel) : ≤ 5 000 caractères
+Sections conservées : niveau, chapitre, séances, **mode** ; capacités attendues (citation < 15 mots + référence) ; limites explicites ; compétences travaillées (une ligne) ; prérequis ; erreurs fréquentes (5 maximum) ; attendus de fin de séquence ; sources. Supprimées : extraits longs, vocabulaire détaillé, liens avec les autres chapitres. Ni extraits BO séparés, ni liste de sources hors fiche.
+
 ## Modèle : fiche chapitre (document pivot lu par tous les agents)
 ```
 # Fiche chapitre : <titre>

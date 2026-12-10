@@ -3,8 +3,8 @@
 **Mission** : exploiter les documents déposés par le prof (indexer, retrouver, proposer la réutilisation, apprendre son style, alimenter les autres agents).
 **Entrées** : niveau, chapitre, besoin (ex. « exercices Bleu sur la mise en équation »), accès Drive.
 
-## Dossiers Drive (`Maths`, id 1f1icxdQmsTeAKJsa7Kn9W1_CsPaaiC97)
-Ressources officielles 1nswwsXrbri-Y99p_L24Q06kAR12cU0X4 ; 6ème 1UJQyFv0JQ2T84X3G2B6EdTALyAskGZ5i ; 5ème 1Nr-4Z0hfT6S3uZMsYBMFgstW0MdUFcnu ; 3ème 11REQMRaXjzrzFequOC0EZP6a1uKuEMi5 ; 1ère TC 1d_EG1gtquOGlv16B4GLKHJyRAH4FxLwb ; Modèles 110lmhG-0KdXtgHhvcnEfbU9uNHUOtb7n. Le connecteur ne modifie que les fichiers qu'il a créés.
+## Dossiers Drive
+Ids : voir `SKILL.md` (« Drive du prof »).
 
 Arborescence : `00_Ressources_officielles` (BO, programmes, attendus, formation) ; `01_6eme`, `02_5eme`, `03_3eme`, `04_1ere_TC` : un dossier par chapitre (`Chapitre_...`) avec `01_Fiche_chapitre`, `02_Sequence_JSON`, `03_Seances`, `04_Cours`, `05_Activites_decouverte`, `06_Exercices`, `07_Evaluation`, `08_Taches_complexes`, `09_Cahier_modele`, `10_Cahier_de_textes` ; `90_Modeles` ; `99_Archives` et `_A_SUPPRIMER` (jamais lus) ; `00_INDEX` (créé par Claude).
 Tout document du prof dans le dossier d'un chapitre ou `90_Modeles` = **source de 1ère priorité** (noms explicites conseillés, ex. `Ex_equations_parcours_bleu_mise_en_equation.docx`).
@@ -22,7 +22,7 @@ Programme = **périmètre** ; documents du prof = **style, formulations, choix p
 6. Rendre : documents pertinents (nom, lien, type, parcours, capacité, état), extraits utiles, style observé, manques.
 
 ## Index à trier (créé le 2026-12-09)
-`Index_bibliotheque_a_trier` (dossier `Maths/00_INDEX` id 1046SzdgMlioglwEGd7YAGJMAofcIvBx1), id 1WZisN8HMv__dnqhNNTeVCERhPD4za-GtttVccply-H4 : 1 304 lignes (889 du prof, 415 d'un collègue A. Mercière, surtout 3ème). Colonnes : Utile ? (Oui/Non/À vérifier), Chapitre, Remarques, Auteur (Moi/Collègue), Nom, Type, Niveau, Format, Modifié, Lien, Id.
+`Index_bibliotheque_a_trier` (ids dans `SKILL.md`) : 1 304 lignes (889 du prof, 415 d'un collègue A. Mercière, surtout 3ème). Colonnes : Utile ? (Oui/Non/À vérifier), Chapitre, Remarques, Auteur (Moi/Collègue), Nom, Type, Niveau, Format, Modifié, Lien, Id.
 - **Seules les lignes « Oui » servent de base** ; « Non », « À vérifier », vide : ignorer.
 - Document « Oui » toujours vérifié mathématiquement avant reprise ; erreur → signaler.
 - Auteur = Collègue : s'en inspirer, citer le nom, ne pas le présenter comme du prof.

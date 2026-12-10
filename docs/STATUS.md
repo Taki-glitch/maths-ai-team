@@ -26,6 +26,7 @@
 | Skill éco sur une séquence réelle (qualité des documents) | **Non testé** | à comparer avec la mission `20261209-220841-6eme-les-divisions` ; voir `docs/OPTIMISATION.md` |
 | Charte v2 (`reference.docx` du skill éco) | **Structure testée, rendu vu en aperçu** | mêmes styles que l'original (test) ; rendu examiné via LibreOffice sur la séquence 6ème divisions ; **équations non visibles dans l'aperçu LibreOffice, non vérifiées dans Word** |
 | Dépôt direct sur le Drive par le skill éco | **Non testé avec la version éco** | procédure décrite d'après les fichiers déjà déposés par la mission du 2026-12-09 (docx intacts, sous-dossiers 01-10) |
+| Modes essentiel / complet du skill éco | **Structure testée** | `tests/test_eco_skill.py` (modes, budgets chargés à la demande, ids Drive issus de l'original, poids lu −53 % en essentiel) ; **non essayé sur un vrai chapitre**, gain réel en tokens non mesuré |
 | Automatisations permanentes (cron, planification) | **Volontairement absentes** | demandé |
 
 ## Limites connues
