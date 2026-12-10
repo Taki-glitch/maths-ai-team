@@ -1,0 +1,227 @@
+
+==============================================================================
+SEANCE 1 : sens de la division euclidienne, vocabulaire (diviseur < 10)
+==============================================================================
+[S1-V1] 68 = 5 x 13 + 3   (contrôle : 5 x 13 + 3 = 68, reste 3 < 5)
+      multiples de 6 : [6, 12, 18, 24, 30, 36, 42, 48, 54, 60]
+[S1-V2a] 45 = 6 x 7 + 3   (contrôle : 6 x 7 + 3 = 45, reste 3 < 6)
+[S1-V2b] 52 = 6 x 8 + 4   (contrôle : 6 x 8 + 4 = 52, reste 4 < 6)
+[S1-V2c] 60 = 6 x 10 + 0   (contrôle : 6 x 10 + 0 = 60, reste 0 < 6)
+      multiples de 8 : [8, 16, 24, 32, 40, 48, 56, 64]
+[S1-V3] 59 = 8 x 7 + 3   (contrôle : 8 x 7 + 3 = 59, reste 3 < 8)
+[S1-B1] 314 = 6 x 52 + 2   (contrôle : 6 x 52 + 2 = 314, reste 2 < 6)
+      quotient à 2 chiffre(s) ; étapes : 31 : 5 fois 6 (6 x 5 = 30), reste 1 | 14 : 2 fois 6 (6 x 2 = 12), reste 2
+[S1-B2a] 529 = 8 x 66 + 1   (contrôle : 8 x 66 + 1 = 529, reste 1 < 8)
+      quotient à 2 chiffre(s) ; étapes : 52 : 6 fois 8 (8 x 6 = 48), reste 4 | 49 : 6 fois 8 (8 x 6 = 48), reste 1
+[S1-B2b] 706 = 7 x 100 + 6   (contrôle : 7 x 100 + 6 = 706, reste 6 < 7)
+      quotient à 3 chiffre(s) ; étapes : 7 : 1 fois 7 (7 x 1 = 7), reste 0 | 0 : 0 fois 7 (7 x 0 = 0), reste 0 | 6 : 0 fois 7 (7 x 0 = 0), reste 6
+[S1-B2c] 1 263 = 4 x 315 + 3   (contrôle : 4 x 315 + 3 = 1 263, reste 3 < 4)
+      quotient à 3 chiffre(s) ; étapes : 12 : 3 fois 4 (4 x 3 = 12), reste 0 | 6 : 1 fois 4 (4 x 1 = 4), reste 2 | 23 : 5 fois 4 (4 x 5 = 20), reste 3
+[S1-B3] 134 = 9 x 14 + 8   (contrôle : 9 x 14 + 8 = 134, reste 8 < 9)
+      quotient à 2 chiffre(s) ; étapes : 13 : 1 fois 9 (9 x 1 = 9), reste 4 | 44 : 4 fois 9 (9 x 4 = 36), reste 8
+[S1-B4] 220 = 6 x 36 + 4   (contrôle : 6 x 36 + 4 = 220, reste 4 < 6)
+      quotient à 2 chiffre(s) ; étapes : 22 : 3 fois 6 (6 x 3 = 18), reste 4 | 40 : 6 fois 6 (6 x 6 = 36), reste 4
+[S1-R1] dividendes donnant un quotient 13 par 4 : [52, 53, 54, 55]
+[S1-R2a] 75 = 8 x 8 + 11 : calcul juste ; reste 11 >= 8 -> à corriger : 75 = 8 x 9 + 3
+[S1-R2b] 100 = 7 x 13 + 9 : calcul juste ; reste 9 >= 7 -> à corriger : 100 = 7 x 14 + 2
+[S1-R2c] 61 = 9 x 6 + 7 : calcul juste ; reste 7 < 9 -> division euclidienne correcte
+[S1-R3] diviseur 7, quotient 15, plus grand reste 6 : dividende 7 x 15 + 6 = 111
+[S1-M1] 467 = 5 x 93 + 2   (contrôle : 5 x 93 + 2 = 467, reste 2 < 5)
+      quotient à 2 chiffre(s) ; étapes : 46 : 9 fois 5 (5 x 9 = 45), reste 1 | 17 : 3 fois 5 (5 x 3 = 15), reste 2
+[S1-M2] 85 = 9 x 9 + 4   (contrôle : 9 x 9 + 4 = 85, reste 4 < 9)
+
+==============================================================================
+SEANCE 2 : division euclidienne posée, diviseur entier < 100
+==============================================================================
+      multiples de 13 : [13, 26, 39, 52, 65, 78, 91, 104, 117]
+[S2-V1] 851 = 13 x 65 + 6   (contrôle : 13 x 65 + 6 = 851, reste 6 < 13)
+      quotient à 2 chiffre(s) ; étapes : 85 : 6 fois 13 (13 x 6 = 78), reste 7 | 71 : 5 fois 13 (13 x 5 = 65), reste 6
+      multiples de 25 : [25, 50, 75, 100, 125, 150, 175, 200, 225]
+[S2-V2] 1 538 = 25 x 61 + 13   (contrôle : 25 x 61 + 13 = 1 538, reste 13 < 25)
+      quotient à 2 chiffre(s) ; étapes : 153 : 6 fois 25 (25 x 6 = 150), reste 3 | 38 : 1 fois 25 (25 x 1 = 25), reste 13
+      multiples de 21 : [21, 42, 63, 84, 105, 126, 147, 168, 189]
+[S2-V3] 2 140 = 21 x 101 + 19   (contrôle : 21 x 101 + 19 = 2 140, reste 19 < 21)
+      quotient à 3 chiffre(s) ; étapes : 21 : 1 fois 21 (21 x 1 = 21), reste 0 | 4 : 0 fois 21 (21 x 0 = 0), reste 4 | 40 : 1 fois 21 (21 x 1 = 21), reste 19
+      multiples de 36 : [36, 72, 108, 144, 180, 216, 252, 288, 324]
+[S2-B1] 2 047 = 36 x 56 + 31   (contrôle : 36 x 56 + 31 = 2 047, reste 31 < 36)
+      quotient à 2 chiffre(s) ; étapes : 204 : 5 fois 36 (36 x 5 = 180), reste 24 | 247 : 6 fois 36 (36 x 6 = 216), reste 31
+      multiples de 17 : [17, 34, 51, 68, 85, 102, 119, 136, 153]
+[S2-B2] 918 = 17 x 54 + 0   (contrôle : 17 x 54 + 0 = 918, reste 0 < 17)
+      quotient à 2 chiffre(s) ; étapes : 91 : 5 fois 17 (17 x 5 = 85), reste 6 | 68 : 4 fois 17 (17 x 4 = 68), reste 0
+[S2-B3] 5 730 = 56 x 102 + 18   (contrôle : 56 x 102 + 18 = 5 730, reste 18 < 56)
+      quotient à 3 chiffre(s) ; étapes : 57 : 1 fois 56 (56 x 1 = 56), reste 1 | 13 : 0 fois 56 (56 x 0 = 0), reste 13 | 130 : 2 fois 56 (56 x 2 = 112), reste 18
+      ordre de grandeur S2-B3 : 5 600 ÷ 56 = 100, quotient à 3 chiffres
+[S2-B4] 3 253 = 16 x 203 + 5   (contrôle : 16 x 203 + 5 = 3 253, reste 5 < 16)
+      quotient à 3 chiffre(s) ; étapes : 32 : 2 fois 16 (16 x 2 = 32), reste 0 | 5 : 0 fois 16 (16 x 0 = 0), reste 5 | 53 : 3 fois 16 (16 x 3 = 48), reste 5
+[S2-R1] 1 8 ? 4 = 34 x 5 ? + 12 : solutions [(1814, 53)]
+[S2-R1] 1 814 = 34 x 53 + 12   (contrôle : 34 x 53 + 12 = 1 814, reste 12 < 34)
+      quotient à 2 chiffre(s) ; étapes : 181 : 5 fois 34 (34 x 5 = 170), reste 11 | 114 : 3 fois 34 (34 x 3 = 102), reste 12
+[S2-R2] 6 573 = 32 x 205 + 13   (contrôle : 32 x 205 + 13 = 6 573, reste 13 < 32)
+      quotient à 3 chiffre(s) ; étapes : 65 : 2 fois 32 (32 x 2 = 64), reste 1 | 17 : 0 fois 32 (32 x 0 = 0), reste 17 | 173 : 5 fois 32 (32 x 5 = 160), reste 13
+      copie fausse : 32 x 25 + 13 = 813, loin de 6 573 ; ordre de grandeur 6 400 ÷ 32 = 200
+[S2-R3] pour tout quotient q, (45 x q + 44) + 1 = 45 x (q + 1) : reste 0 ; exemple 89 = 45 x 1 + 44, 90 = 45 x 2 + 0
+[S2-R3ex] 89 = 45 x 1 + 44   (contrôle : 45 x 1 + 44 = 89, reste 44 < 45)
+[S2-R3ex2] 90 = 45 x 2 + 0   (contrôle : 45 x 2 + 0 = 90, reste 0 < 45)
+[S2-M1] 4 593 = 45 x 102 + 3   (contrôle : 45 x 102 + 3 = 4 593, reste 3 < 45)
+      quotient à 3 chiffre(s) ; étapes : 45 : 1 fois 45 (45 x 1 = 45), reste 0 | 9 : 0 fois 45 (45 x 0 = 0), reste 9 | 93 : 2 fois 45 (45 x 2 = 90), reste 3
+[S2-M2] 1 729 = 62 x 27 + 55   (contrôle : 62 x 27 + 55 = 1 729, reste 55 < 62)
+      quotient à 2 chiffre(s) ; étapes : 172 : 2 fois 62 (62 x 2 = 124), reste 48 | 489 : 7 fois 62 (62 x 7 = 434), reste 55
+
+==============================================================================
+SEANCE 3 : division décimale, diviseur entier non nul < 10
+==============================================================================
+[S3-V1] 31,5 ÷ 7 = 4,5   (contrôle : 7 x 4,5 = 31,5)
+      étapes : 31 : 4 fois 7, reste 3 | on abaisse le chiffre des dixièmes : virgule au quotient | 35 : 5 fois 7, reste 0
+[S3-V2] 23 ÷ 4 = 5,75   (contrôle : 4 x 5,75 = 23)
+      étapes : 23 : 5 fois 4, reste 3 | on abaisse le chiffre des dixièmes : virgule au quotient | on ajoute un zéro | 30 : 7 fois 4, reste 2 | on ajoute un zéro | 20 : 5 fois 4, reste 0
+[S3-V3] 8,52 ÷ 3 = 2,84   (contrôle : 3 x 2,84 = 8,52)
+      étapes : 8 : 2 fois 3, reste 2 | on abaisse le chiffre des dixièmes : virgule au quotient | 25 : 8 fois 3, reste 1 | 12 : 4 fois 3, reste 0
+[S3-B1a] 92,4 ÷ 6 = 15,4   (contrôle : 6 x 15,4 = 92,4)
+      étapes : 9 : 1 fois 6, reste 3 | 32 : 5 fois 6, reste 2 | on abaisse le chiffre des dixièmes : virgule au quotient | 24 : 4 fois 6, reste 0
+[S3-B1b] 51 ÷ 4 = 12,75   (contrôle : 4 x 12,75 = 51)
+      étapes : 5 : 1 fois 4, reste 1 | 11 : 2 fois 4, reste 3 | on abaisse le chiffre des dixièmes : virgule au quotient | on ajoute un zéro | 30 : 7 fois 4, reste 2 | on ajoute un zéro | 20 : 5 fois 4, reste 0
+[S3-B1c] 106,2 ÷ 9 = 11,8   (contrôle : 9 x 11,8 = 106,2)
+      étapes : 10 : 1 fois 9, reste 1 | 16 : 1 fois 9, reste 7 | on abaisse le chiffre des dixièmes : virgule au quotient | 72 : 8 fois 9, reste 0
+[S3-B1d] 7,35 ÷ 5 = 1,47   (contrôle : 5 x 1,47 = 7,35)
+      étapes : 7 : 1 fois 5, reste 2 | on abaisse le chiffre des dixièmes : virgule au quotient | 23 : 4 fois 5, reste 3 | 35 : 7 fois 5, reste 0
+[S3-B1e] 2,64 ÷ 8 = 0,33   (contrôle : 8 x 0,33 = 2,64)
+      étapes : on abaisse le chiffre des dixièmes : virgule au quotient | 26 : 3 fois 8, reste 2 | 24 : 3 fois 8, reste 0
+[S3-B2a] 6 x 5,7 = 34,2 -> juste
+[S3-B2b] 5 x 3,6 = 18 -> juste
+[S3-B2c] 9 x 4,06 = 36,54 -> faux
+[S3-B2a] 34,2 ÷ 6 = 5,7   (contrôle : 6 x 5,7 = 34,2)
+      étapes : 34 : 5 fois 6, reste 4 | on abaisse le chiffre des dixièmes : virgule au quotient | 42 : 7 fois 6, reste 0
+[S3-B2b] 18 ÷ 5 = 3,6   (contrôle : 5 x 3,6 = 18)
+      étapes : 18 : 3 fois 5, reste 3 | on abaisse le chiffre des dixièmes : virgule au quotient | on ajoute un zéro | 30 : 6 fois 5, reste 0
+[S3-B2c] 41,4 ÷ 9 = 4,6   (contrôle : 9 x 4,6 = 41,4)
+      étapes : 41 : 4 fois 9, reste 5 | on abaisse le chiffre des dixièmes : virgule au quotient | 54 : 6 fois 9, reste 0
+[S3-R1a] 10 ÷ 3 = 3,3333... : 10 : 3 fois 3, reste 1 | on abaisse le chiffre des dixièmes : virgule au quotient | on ajoute un zéro | 10 : 3 fois 3, reste 1 | on ajoute un zéro | 10 : 3 fois 3, reste 1 | on ajoute un zéro | 10 : 3 fois 3, reste 1 | on ajoute un zéro | 10 : 3 fois 3, reste 1 | ... (la division continue)  (reste 1 qui revient : ne s'arrête pas)
+[S3-R1b] 25 ÷ 6 = 4,1666... : 25 : 4 fois 6, reste 1 | on abaisse le chiffre des dixièmes : virgule au quotient | on ajoute un zéro | 10 : 1 fois 6, reste 4 | on ajoute un zéro | 40 : 6 fois 6, reste 4 | on ajoute un zéro | 40 : 6 fois 6, reste 4 | on ajoute un zéro | 40 : 6 fois 6, reste 4 | ... (la division continue)  (reste 4 qui revient)
+[S3-R2a] 16,45 ÷ 7 = 2,35   (contrôle : 7 x 2,35 = 16,45)
+      étapes : 16 : 2 fois 7, reste 2 | on abaisse le chiffre des dixièmes : virgule au quotient | 24 : 3 fois 7, reste 3 | 35 : 5 fois 7, reste 0
+[S3-R2b] 3,6 ÷ 8 = 0,45   (contrôle : 8 x 0,45 = 3,6)
+      étapes : on abaisse le chiffre des dixièmes : virgule au quotient | 36 : 4 fois 8, reste 4 | on ajoute un zéro | 40 : 5 fois 8, reste 0
+[S3-R3] 1 ÷ b s'arrête pour b = 1 (1 ÷ 1 = 1), 2 (1 ÷ 2 = 0,5), 4 (1 ÷ 4 = 0,25), 5 (1 ÷ 5 = 0,2), 8 (1 ÷ 8 = 0,125) ; ne s'arrête pas pour 3, 6, 7, 9
+[S3-M1a] 74,4 ÷ 8 = 9,3   (contrôle : 8 x 9,3 = 74,4)
+      étapes : 74 : 9 fois 8, reste 2 | on abaisse le chiffre des dixièmes : virgule au quotient | 24 : 3 fois 8, reste 0
+[S3-M1b] 27 ÷ 6 = 4,5   (contrôle : 6 x 4,5 = 27)
+      étapes : 27 : 4 fois 6, reste 3 | on abaisse le chiffre des dixièmes : virgule au quotient | on ajoute un zéro | 30 : 5 fois 6, reste 0
+
+==============================================================================
+SEANCE 4 : problèmes de division
+==============================================================================
+[S4-V1] 8,5 ÷ 5 = 1,7   (contrôle : 5 x 1,7 = 8,5)
+      étapes : 8 : 1 fois 5, reste 3 | on abaisse le chiffre des dixièmes : virgule au quotient | 35 : 7 fois 5, reste 0
+[S4-V2] 70 = 6 x 11 + 4   (contrôle : 6 x 11 + 4 = 70, reste 4 < 6)
+[S4-V3] 52 = 8 x 6 + 4   (contrôle : 8 x 6 + 4 = 52, reste 4 < 8)
+      S4-V3 : 6 tables -> 48 places, 4 personnes debout, donc 7 tables
+[S4-B1] 18,8 ÷ 4 = 4,7   (contrôle : 4 x 4,7 = 18,8)
+      étapes : 18 : 4 fois 4, reste 2 | on abaisse le chiffre des dixièmes : virgule au quotient | 28 : 7 fois 4, reste 0
+[S4-B2] 618 = 26 x 23 + 20   (contrôle : 26 x 23 + 20 = 618, reste 20 < 26)
+      quotient à 2 chiffre(s) ; étapes : 61 : 2 fois 26 (26 x 2 = 52), reste 9 | 98 : 3 fois 26 (26 x 3 = 78), reste 20
+      S4-B2 : 23 rangées complètes, 20 spectateurs restants -> 24 rangées
+[S4-B3] 1 000 = 34 x 29 + 14   (contrôle : 34 x 29 + 14 = 1 000, reste 14 < 34)
+      quotient à 2 chiffre(s) ; étapes : 100 : 2 fois 34 (34 x 2 = 68), reste 32 | 320 : 9 fois 34 (34 x 9 = 306), reste 14
+[S4-B4a] 9,3 ÷ 6 = 1,55   (contrôle : 6 x 1,55 = 9,3)
+      étapes : 9 : 1 fois 6, reste 3 | on abaisse le chiffre des dixièmes : virgule au quotient | 33 : 5 fois 6, reste 3 | on ajoute un zéro | 30 : 5 fois 6, reste 0
+[S4-B4b] 6,4 ÷ 4 = 1,6   (contrôle : 4 x 1,6 = 6,4)
+      étapes : 6 : 1 fois 4, reste 2 | on abaisse le chiffre des dixièmes : virgule au quotient | 24 : 6 fois 4, reste 0
+      S4-B4 : 1,55 € < 1,60 € : pack de 6 plus avantageux ; erreur fréquente 9,30 > 6,40
+[S4-R1a] 3,4 ÷ 4 = 0,85   (contrôle : 4 x 0,85 = 3,4)
+      étapes : on abaisse le chiffre des dixièmes : virgule au quotient | 34 : 8 fois 4, reste 2 | on ajoute un zéro | 20 : 5 fois 4, reste 0
+[S4-R1b] 4,98 ÷ 6 = 0,83   (contrôle : 6 x 0,83 = 4,98)
+      étapes : on abaisse le chiffre des dixièmes : virgule au quotient | 49 : 8 fois 6, reste 1 | 18 : 3 fois 6, reste 0
+[S4-R1c] 7,56 ÷ 9 = 0,84   (contrôle : 9 x 0,84 = 7,56)
+      étapes : on abaisse le chiffre des dixièmes : virgule au quotient | 75 : 8 fois 9, reste 3 | 36 : 4 fois 9, reste 0
+      S4-R1 : 0,83 < 0,84 < 0,85 : lot de 6 le plus avantageux
+[S4-R2a] 1 000 = 8 x 125 + 0   (contrôle : 8 x 125 + 0 = 1 000, reste 0 < 8)
+      quotient à 3 chiffre(s) ; étapes : 10 : 1 fois 8 (8 x 1 = 8), reste 2 | 20 : 2 fois 8 (8 x 2 = 16), reste 4 | 40 : 5 fois 8 (8 x 5 = 40), reste 0
+[S4-R2b] 125 = 60 x 2 + 5   (contrôle : 60 x 2 + 5 = 125, reste 5 < 60)
+      S4-R2 : 1 000 pages en 125 min = 2 h 5 min
+[S4-R3] nombres entre 11 et 99 avec reste 1 par 4, par 5 et par 6 : [61]
+[S4-R3/4] 61 = 4 x 15 + 1   (contrôle : 4 x 15 + 1 = 61, reste 1 < 4)
+[S4-R3/5] 61 = 5 x 12 + 1   (contrôle : 5 x 12 + 1 = 61, reste 1 < 5)
+[S4-R3/6] 61 = 6 x 10 + 1   (contrôle : 6 x 10 + 1 = 61, reste 1 < 6)
+[S4-M1] 6,3 ÷ 7 = 0,9   (contrôle : 7 x 0,9 = 6,3)
+      étapes : on abaisse le chiffre des dixièmes : virgule au quotient | 63 : 9 fois 7, reste 0
+[S4-M2] 478 = 9 x 53 + 1   (contrôle : 9 x 53 + 1 = 478, reste 1 < 9)
+      quotient à 2 chiffre(s) ; étapes : 47 : 5 fois 9 (9 x 5 = 45), reste 2 | 28 : 3 fois 9 (9 x 3 = 27), reste 1
+      S4-M2 : 53 minibus pleins, 1 supporter restant -> 54 minibus
+
+==============================================================================
+SEANCE 5 : ordre de grandeur et révision
+==============================================================================
+[S5-V1a] 3 588 = 6 x 598 + 0   (contrôle : 6 x 598 + 0 = 3 588, reste 0 < 6)
+[S5-V1b] 41,6 ÷ 8 = 5,2   (contrôle : 8 x 5,2 = 41,6)
+      étapes : 41 : 5 fois 8, reste 1 | on abaisse le chiffre des dixièmes : virgule au quotient | 16 : 2 fois 8, reste 0
+[S5-V1c] 2 893 = 31 x 93 + 10   (contrôle : 31 x 93 + 10 = 2 893, reste 10 < 31)
+      ordres de grandeur : 3 600 ÷ 6 = 600 ; 40 ÷ 8 = 5 ; 2 700 ÷ 30 = 90 (ou 3 000 ÷ 30 = 100)
+[S5-V2a] 5 642 = 7 x 806 + 0   (contrôle : 7 x 806 + 0 = 5 642, reste 0 < 7)
+      quotient à 3 chiffre(s) ; étapes : 56 : 8 fois 7 (7 x 8 = 56), reste 0 | 4 : 0 fois 7 (7 x 0 = 0), reste 4 | 42 : 6 fois 7 (7 x 6 = 42), reste 0
+[S5-V2b] 27,6 ÷ 4 = 6,9   (contrôle : 4 x 6,9 = 27,6)
+      étapes : 27 : 6 fois 4, reste 3 | on abaisse le chiffre des dixièmes : virgule au quotient | 36 : 9 fois 4, reste 0
+[S5-V2c] 48,5 ÷ 5 = 9,7   (contrôle : 5 x 9,7 = 48,5)
+      étapes : 48 : 9 fois 5, reste 3 | on abaisse le chiffre des dixièmes : virgule au quotient | 35 : 7 fois 5, reste 0
+[S5-V3a] 1 337 = 9 x 148 + 5   (contrôle : 9 x 148 + 5 = 1 337, reste 5 < 9)
+[S5-V3b] 694 = 5 x 138 + 4   (contrôle : 5 x 138 + 4 = 694, reste 4 < 5)
+      quotient à 3 chiffre(s) ; étapes : 6 : 1 fois 5 (5 x 1 = 5), reste 1 | 19 : 3 fois 5 (5 x 3 = 15), reste 4 | 44 : 8 fois 5 (5 x 8 = 40), reste 4
+      multiples de 30 : [30, 60, 90, 120, 150, 180, 210, 240]
+[S5-V4] 230 = 30 x 7 + 20   (contrôle : 30 x 7 + 20 = 230, reste 20 < 30)
+[S5-B1a] 7 304 = 52 x 140 + 24   (contrôle : 52 x 140 + 24 = 7 304, reste 24 < 52)
+[S5-B1b] 6 323 = 9 x 702 + 5   (contrôle : 9 x 702 + 5 = 6 323, reste 5 < 9)
+      quotient à 3 chiffre(s) ; étapes : 63 : 7 fois 9 (9 x 7 = 63), reste 0 | 2 : 0 fois 9 (9 x 0 = 0), reste 2 | 23 : 2 fois 9 (9 x 2 = 18), reste 5
+[S5-B1c] 2 683 = 38 x 70 + 23   (contrôle : 38 x 70 + 23 = 2 683, reste 23 < 38)
+      quotient à 2 chiffre(s) ; étapes : 268 : 7 fois 38 (38 x 7 = 266), reste 2 | 23 : 0 fois 38 (38 x 0 = 0), reste 23
+[S5-B2a] 63,9 ÷ 10 = 6,39
+[S5-B2a] 4,5 ÷ 100 = 0,045
+[S5-B2a] 2 075 ÷ 1 000 = 2,075
+[S5-B2b] 104,5 ÷ 5 = 20,9   (contrôle : 5 x 20,9 = 104,5)
+      étapes : 10 : 2 fois 5, reste 0 | 4 : 0 fois 5, reste 4 | on abaisse le chiffre des dixièmes : virgule au quotient | 45 : 9 fois 5, reste 0
+[S5-B2b] 33 ÷ 4 = 8,25   (contrôle : 4 x 8,25 = 33)
+      étapes : 33 : 8 fois 4, reste 1 | on abaisse le chiffre des dixièmes : virgule au quotient | on ajoute un zéro | 10 : 2 fois 4, reste 2 | on ajoute un zéro | 20 : 5 fois 4, reste 0
+[S5-B2c] 91,8 ÷ 6 = 15,3   (contrôle : 6 x 15,3 = 91,8)
+      étapes : 9 : 1 fois 6, reste 3 | 31 : 5 fois 6, reste 1 | on abaisse le chiffre des dixièmes : virgule au quotient | 18 : 3 fois 6, reste 0
+      S5-B2c : 90 ÷ 6 = 15 ; 6 x 1,53 = 9,18 et non 91,8
+[S5-B3a] 425 = 15 x 28 + 5   (contrôle : 15 x 28 + 5 = 425, reste 5 < 15)
+      quotient à 2 chiffre(s) ; étapes : 42 : 2 fois 15 (15 x 2 = 30), reste 12 | 125 : 8 fois 15 (15 x 8 = 120), reste 5
+[S5-B3b] 317 = 52 x 6 + 5   (contrôle : 52 x 6 + 5 = 317, reste 5 < 52)
+      quotient à 1 chiffre(s) ; étapes : 317 : 6 fois 52 (52 x 6 = 312), reste 5
+      S5-B3b : 6 navettes pleines, 5 personnes restantes -> 7 navettes
+[S5-B4a] 16,2 ÷ 9 = 1,8   (contrôle : 9 x 1,8 = 16,2)
+      étapes : 16 : 1 fois 9, reste 7 | on abaisse le chiffre des dixièmes : virgule au quotient | 72 : 8 fois 9, reste 0
+[S5-B4b] 8,75 ÷ 5 = 1,75   (contrôle : 5 x 1,75 = 8,75)
+      étapes : 8 : 1 fois 5, reste 3 | on abaisse le chiffre des dixièmes : virgule au quotient | 37 : 7 fois 5, reste 2 | 25 : 5 fois 5, reste 0
+[S5-B4b] 3,6 ÷ 2 = 1,8   (contrôle : 2 x 1,8 = 3,6)
+      étapes : 3 : 1 fois 2, reste 1 | on abaisse le chiffre des dixièmes : virgule au quotient | 16 : 8 fois 2, reste 0
+[S5-R1] 147,6 ÷ 6 = 24,6   (contrôle : 6 x 24,6 = 147,6)
+      étapes : 14 : 2 fois 6, reste 2 | 27 : 4 fois 6, reste 3 | on abaisse le chiffre des dixièmes : virgule au quotient | 36 : 6 fois 6, reste 0
+[S5-R1] 14,76 ÷ 6 = 2,46   (contrôle : 6 x 2,46 = 14,76)
+      étapes : 14 : 2 fois 6, reste 2 | on abaisse le chiffre des dixièmes : virgule au quotient | 27 : 4 fois 6, reste 3 | 36 : 6 fois 6, reste 0
+[S5-R1] 1,476 ÷ 6 = 0,246   (contrôle : 6 x 0,246 = 1,476)
+      étapes : on abaisse le chiffre des dixièmes : virgule au quotient | 14 : 2 fois 6, reste 2 | 27 : 4 fois 6, reste 3 | 36 : 6 fois 6, reste 0
+[S5-R1ref] 1 476 = 6 x 246 + 0   (contrôle : 6 x 246 + 0 = 1 476, reste 0 < 6)
+[S5-R2a] 8 050 = 23 x 350 + 0   (contrôle : 23 x 350 + 0 = 8 050, reste 0 < 23)
+      quotient à 3 chiffre(s) ; étapes : 80 : 3 fois 23 (23 x 3 = 69), reste 11 | 115 : 5 fois 23 (23 x 5 = 115), reste 0 | 0 : 0 fois 23 (23 x 0 = 0), reste 0
+[S5-R2b] 1 610 = 23 x 70 + 0   (contrôle : 23 x 70 + 0 = 1 610, reste 0 < 23)
+      quotient à 2 chiffre(s) ; étapes : 161 : 7 fois 23 (23 x 7 = 161), reste 0 | 0 : 0 fois 23 (23 x 0 = 0), reste 0
+[S5-R2c] plus petit entier dont le quotient par 47 a 3 chiffres : 4700 (= 47 x 100)
+[S5-R3] dividendes de quotient 25 par 8 : [200, 201, 202, 203, 204, 205, 206, 207] ; divisibles par 5 : [200, 205]
+[S5-M1] 7 128 = 24 x 297 + 0   (contrôle : 24 x 297 + 0 = 7 128, reste 0 < 24)
+      quotient à 3 chiffre(s) ; étapes : 71 : 2 fois 24 (24 x 2 = 48), reste 23 | 232 : 9 fois 24 (24 x 9 = 216), reste 16 | 168 : 7 fois 24 (24 x 7 = 168), reste 0
+      S5-M1 : ordre de grandeur 7 200 ÷ 24 = 300, quotient à 3 chiffres
+
+==============================================================================
+VALEURS CITEES DANS LES RELANCES ET LES REPERES DU CORRIGE
+==============================================================================
+[S2-R1 relance] quotients 5? avec 34 x q terminé par 2 : [53, 58] ; 34 x 58 + 12 = 1984
+Relances et repères : vérifiés
+
+==============================================================================
+CONTROLES GLOBAUX
+==============================================================================
+Divisions présentes dans plusieurs exercices : aucune
+Nombre de divisions contrôlées : 100
+Diviseurs des divisions euclidiennes et décimales : [1, 2, 3, 4, 5, 6, 7, 8, 9, 13, 15, 16, 17, 21, 23, 24, 25, 26, 30, 31, 32, 34, 36, 38, 45, 52, 56, 60, 62]
+Nombre de vérifications : 481
+
+TOUT EST VERIFIE

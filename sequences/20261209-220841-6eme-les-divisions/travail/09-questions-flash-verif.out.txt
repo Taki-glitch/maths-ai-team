@@ -1,0 +1,110 @@
+=== Séance 1 : sens de la division euclidienne, vocabulaire ===
+OK    Q1  7 × 8 = 56 (procédure 70 − 14)
+OK    Q2  combien de fois 6 dans 42 : 7
+OK    Q3  72 ÷ 9 = 8
+OK    Q4  52,3 ÷ 10 = 5,23
+OK    Q5  38 = 5 × 7 + 3 ; erreur attendue 5 × 6 + 8 (reste 8 ≥ 5)
+OK    Q6  30 bonbons pour 4 : 7 chacun, reste 2 (30 = 4 × 7 + 2)
+
+=== Séance 2 : technique posée (diviseur entier inférieur à 100) ===
+OK    Q1  24 × 4 = 96 (double du double : 48 puis 96)
+OK    Q2  24 × 9 = 216 (240 − 24)
+OK    Q3  divisibles par 2 : 240, 318 ; par 5 : 135, 240 ; par 10 : 240
+OK    Q4  184 ÷ 8 = 23 (160 ÷ 8 + 24 ÷ 8 = 20 + 3)
+OK    Q5  132 ÷ 4 = 33 (moitié 66, puis moitié 33)
+OK    Q6  42 < 45 < 48 ; 45 = 6 × 7 + 3
+
+=== Séance 3 : division décimale par un entier non nul inférieur à 10 ===
+OK    Q1  1/100 = 0,01 (rappel 1/10 = 0,1 ; 1/1000 = 0,001)
+OK    Q2  8,3 ÷ 100 = 0,083
+OK    Q3  615 ÷ 1 000 = 0,615
+OK    Q4  4,8 ÷ 4 = 1,2 (4 ÷ 4 + 8 dixièmes ÷ 4) ; vérif 1,2 × 4 = 4,8
+OK    Q5  9,6 ÷ 3 = 3,2 ; vérif 3,2 × 3 = 9,6
+OK    Q6  5 ÷ 2 = 2,5 (50 dixièmes ÷ 2 = 25 dixièmes) ; division euclidienne 5 = 2 × 2 + 1
+
+=== Séance 4 : problèmes de division ===
+OK    Q1  54 ÷ 6 = 9
+OK    Q2  47 = 6 × 7 + 5
+OK    Q3  130 min = 2 h 10 min (130 = 60 × 2 + 10)
+OK    Q4  175 cL = 1,75 L (175 ÷ 100)
+OK    Q5  29 = 4 × 7 + 1 : 8 tables (7 ne suffisent pas)
+OK    Q6  13 € ÷ 2 = 6,50 € (et non « 6 reste 1 »)
+
+=== Séance 5 : ordre de grandeur, bilan ===
+OK    Q1  72 ÷ 8 = 9
+OK    Q2  3 400 ÷ 1 000 = 3,4
+OK    Q3  Vrai/Faux 27 ÷ 1 000 = 0,27 : FAUX, 0,027
+OK    Q4  400 < 487 < 500 ; centaine la plus proche : 500
+OK    Q5  6 × 49 ≈ 6 × 50 = 300 (valeur exacte 294)
+OK    Q6  3 000 ÷ 6 = 500 (30 centaines ÷ 6 = 5 centaines)
+
+=== Erreurs attendues et exemples cités dans le corrigé ===
+OK    S1 Q5 erreur 38 = 5 × 6 + 8 (égalité juste, reste trop grand)
+OK    S1 Q6 erreur reste 6 si quotient 6
+OK    S2 Q1 erreur 86 (retenue oubliée)
+OK    S2 Q6 erreur 45 = 6 × 8 − 3
+OK    S4 Q2 erreurs 6 × 8 − 1 et 6 × 6 + 11 (égalités justes, forme fausse)
+OK    S4 Q6 procédure 6 + 0,50 ; vérif 6,50 × 2 = 13
+OK    S5 Q4 écarts 13 et 87
+OK    S5 Q3 contrôle 0,27 × 1 000 = 270
+OK    S5 Q6 exemple 3 180 ÷ 6 = 530, proche de 500, 3 chiffres
+
+=== Contrôles transversaux ===
+OK    S1 : durée totale 480 s = 8 min (durée prévue au plan)
+OK    S1 : 6 questions (entre 5 et 10)
+OK    S2 : durée totale 480 s = 8 min (durée prévue au plan)
+OK    S2 : 6 questions (entre 5 et 10)
+OK    S3 : durée totale 480 s = 8 min (durée prévue au plan)
+OK    S3 : 6 questions (entre 5 et 10)
+OK    S4 : durée totale 480 s = 8 min (durée prévue au plan)
+OK    S4 : 6 questions (entre 5 et 10)
+OK    S5 : durée totale 480 s = 8 min (durée prévue au plan)
+OK    S5 : 6 questions (entre 5 et 10)
+OK    diviseur 6 dans 42 ÷ 6 : cadre CM
+OK    42 ÷ 6 n'est pas un calcul de l'évaluation
+OK    diviseur 9 dans 72 ÷ 9 : cadre CM
+OK    72 ÷ 9 n'est pas un calcul de l'évaluation
+OK    diviseur 10 dans 52,3 ÷ 10 : cadre CM
+OK    52,3 ÷ 10 n'est pas un calcul de l'évaluation
+OK    diviseur 5 dans 38 ÷ 5 : cadre CM
+OK    38 ÷ 5 n'est pas un calcul de l'évaluation
+OK    diviseur 4 dans 30 ÷ 4 : cadre CM
+OK    30 ÷ 4 n'est pas un calcul de l'évaluation
+OK    diviseur 8 dans 184 ÷ 8 : cadre CM
+OK    184 ÷ 8 n'est pas un calcul de l'évaluation
+OK    diviseur 4 dans 132 ÷ 4 : cadre CM
+OK    132 ÷ 4 n'est pas un calcul de l'évaluation
+OK    diviseur 6 dans 45 ÷ 6 : cadre CM
+OK    45 ÷ 6 n'est pas un calcul de l'évaluation
+OK    diviseur 100 dans 8,3 ÷ 100 : cadre CM
+OK    8,3 ÷ 100 n'est pas un calcul de l'évaluation
+OK    diviseur 1000 dans 615 ÷ 1000 : cadre CM
+OK    615 ÷ 1000 n'est pas un calcul de l'évaluation
+OK    diviseur 4 dans 4,8 ÷ 4 : cadre CM
+OK    4,8 ÷ 4 n'est pas un calcul de l'évaluation
+OK    diviseur 3 dans 9,6 ÷ 3 : cadre CM
+OK    9,6 ÷ 3 n'est pas un calcul de l'évaluation
+OK    diviseur 2 dans 5 ÷ 2 : cadre CM
+OK    5 ÷ 2 n'est pas un calcul de l'évaluation
+OK    diviseur 6 dans 54 ÷ 6 : cadre CM
+OK    54 ÷ 6 n'est pas un calcul de l'évaluation
+OK    diviseur 6 dans 47 ÷ 6 : cadre CM
+OK    47 ÷ 6 n'est pas un calcul de l'évaluation
+OK    diviseur 60 dans 130 ÷ 60 : cadre CM
+OK    130 ÷ 60 n'est pas un calcul de l'évaluation
+OK    diviseur 100 dans 175 ÷ 100 : cadre CM
+OK    175 ÷ 100 n'est pas un calcul de l'évaluation
+OK    diviseur 4 dans 29 ÷ 4 : cadre CM
+OK    29 ÷ 4 n'est pas un calcul de l'évaluation
+OK    diviseur 2 dans 13 ÷ 2 : cadre CM
+OK    13 ÷ 2 n'est pas un calcul de l'évaluation
+OK    diviseur 8 dans 72 ÷ 8 : cadre CM
+OK    72 ÷ 8 n'est pas un calcul de l'évaluation
+OK    diviseur 1000 dans 3400 ÷ 1000 : cadre CM
+OK    3400 ÷ 1000 n'est pas un calcul de l'évaluation
+OK    diviseur 1000 dans 27 ÷ 1000 : cadre CM
+OK    27 ÷ 1000 n'est pas un calcul de l'évaluation
+OK    diviseur 6 dans 3000 ÷ 6 : cadre CM
+OK    3000 ÷ 6 n'est pas un calcul de l'évaluation
+
+TOUT EST VERIFIE

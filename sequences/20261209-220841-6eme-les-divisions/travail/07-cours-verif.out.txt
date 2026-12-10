@@ -1,0 +1,54 @@
+=== Séance 1 : sens et vocabulaire ===
+OK      Activité roses : 95 = 7 x 13 + 4
+OK      95 roses = 13 x 7 roses + 4 roses (13 bouquets, 4 roses restantes)
+OK      Partition : 7 vases, 13 roses par vase, il reste 4 roses
+OK      Exemple 157 = 6 x 26 + 1
+OK      Erreur : 157 = 6 x 25 + 7 est une égalité vraie mais 7 >= 6 (pas une division euclidienne)
+OK      Remarque reste nul : 63 = 7 x 9 + 0
+OK      Rouge (rappel plan) : 53 = 4 x 13 + 1
+=== Séance 2 : technique posée, diviseur entier < 100 ===
+OK      Activité : 3 128 = 24 x 130 + 8
+OK      Exemple 6 345 / 21 : quotient 302, reste 3
+      étapes 6345/21 : [(63, 3, 63, 0), (4, 0, 0, 4), (45, 2, 42, 3)]
+OK      Étapes 6 345 / 21 : 63 -> 3 (63, r 0) ; 4 -> 0 (0, r 4) ; 45 -> 2 (42, r 3)
+OK      Multiples de 21 : 21, 42, 63, 84, 105, 126, 147, 168, 189
+OK      Nombre de chiffres du quotient : 21 <= 63 (centaines) -> 3 chiffres
+OK      Ordre de grandeur : 6 300 / 21 = 300
+OK      Vérification : 21 x 302 + 3 = 6 345 et 3 < 21
+OK      Erreur zéro oublié : 21 x 32 + 3 = 675 (différent de 6 345)
+OK      Diviseur 21 entier < 100
+=== Séance 3 : division décimale, diviseur entier non nul < 10 ===
+OK      Activité : 7 / 4 = 1,75 ; 7 = 4 x 1 + 3
+OK      Activité : 43,2 / 8 = 5,4
+      étapes 9855/6 : [(9, 1, 6, 3, 'partie entière'), (38, 6, 36, 2, 'partie entière'), (25, 4, 24, 1, 'partie entière'), (15, 2, 12, 3, 'partie entière'), (30, 5, 30, 0, 'après la virgule (zéro ajouté)')]
+OK      9 855 / 6 = 1 642,5
+OK      Étapes 9 855 / 6 : 9->1 r3 ; 38->6 r2 ; 25->4 r1 ; 15->2 r3 ; 30->5 r0
+OK      Vérification : 1 642,5 x 6 = 9 855
+      étapes 986,3/5 : [(9, 1, 5, 4, 'partie entière'), (48, 9, 45, 3, 'partie entière'), (36, 7, 35, 1, 'partie entière'), (13, 2, 10, 3, 'après la virgule'), (30, 6, 30, 0, 'après la virgule (zéro ajouté)')]
+OK      986,3 / 5 = 197,26
+OK      Étapes 986,3 / 5 : 9->1 r4 ; 48->9 r3 ; 36->7 r1 ; 13->2 r3 ; 30->6 r0
+OK      Vérification : 197,26 x 5 = 986,3
+OK      Erreur virgule : 19,726 x 5 = 98,63 (différent de 986,3) ; ordre de grandeur 1 000 / 5 = 200
+OK      Remarque : 10 / 3 = 3 reste 1 à chaque étape (3,333...)
+OK      3 x 3,33 = 9,99 (différent de 10)
+OK      Diviseurs 6, 5, 4, 8 entiers non nuls < 10
+=== Séance 4 : problèmes ===
+OK      Jus : 1,5 L = 150 cL ; 150 / 8 = 18,75 cL
+OK      Vérification : 8 x 18,75 = 150
+OK      Verres : 1,25 L = 125 cL ; 125 = 20 x 6 + 5
+OK      Bus : 536 = 45 x 11 + 41 -> 12 bus
+OK      12 bus suffisent (12 x 45 = 540 >= 536), 11 non (495 < 536)
+OK      Tissu : 15,60 / 3 = 5,2 m
+OK      Durée : 195 min = 60 x 3 + 15 -> 3 h 15 min
+=== Séance 5 : ordre de grandeur ===
+OK      75,5 / 5 = 15,1 ; ordre de grandeur 75 / 5 = 15
+OK      1,51 incohérent : 5 x 1,51 = 7,55
+OK      4 872 / 8 = 609 ; ordre de grandeur 4 800 / 8 = 600
+OK      69 incohérent : 8 x 69 = 552
+OK      5 628 / 28 = 201 ; ordre de grandeur 5 600 / 28 = 200
+OK      63,6 / 6 = 10,6 ; ordre de grandeur 60 / 6 = 10
+=== Garde-fous ===
+OK      Aucun couple de l'évaluation réutilisé
+OK      Tous les diviseurs entiers < 100 (euclidienne)
+OK      Divisions décimales posées : diviseur entier non nul < 10
+TOUT EST VERIFIE

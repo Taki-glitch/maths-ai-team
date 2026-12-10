@@ -1,0 +1,26 @@
+OK    95 = 7 x 13 + 4 (diviseur entier < 10, reste < diviseur)
+OK    157 = 6 x 26 + 1 (diviseur entier < 10, reste < diviseur)
+OK    53 = 4 x 13 + 1 (diviseur entier < 10, reste < diviseur)
+OK    6345 = 21 x 302 + 3 (diviseur entier < 100, reste < diviseur)
+OK    3128 = 24 x 130 + 8 (diviseur entier < 100, reste < diviseur)
+OK    2047 = 36 x 56 + 31 (diviseur entier < 100, reste < diviseur)
+OK    918 = 17 x 54 + 0 (diviseur entier < 100, reste < diviseur)
+OK    multiples de 24 : 24..216
+OK    9855 / 6 = 3285/2 exact (diviseur entier non nul < 10)
+OK    9863/10 / 5 = 9863/50 exact (diviseur entier non nul < 10)
+OK    7 / 4 = 7/4 exact (diviseur entier non nul < 10)
+OK    216/5 / 8 = 27/5 exact (diviseur entier non nul < 10)
+OK    10/3 non décimal (dénominateur réduit contient 3)
+OK    73/6 non décimal
+OK    150 / 8 = 75/4 exact (diviseur entier non nul < 10)
+OK    78/5 / 3 = 26/5 exact (diviseur entier non nul < 10)
+OK    125 = 20 x 6 + 5 (diviseur entier < 100, reste < diviseur)
+OK    536 = 45 x 11 + 41 (diviseur entier < 100, reste < diviseur)
+OK    bus : 12 bus nécessaires
+OK    roses : 295 = 16 x 18 + 7
+OK    4872 = 8 x 609 + 0 (diviseur entier < 10, reste < diviseur)
+OK    318/5 / 6 = 53/5 exact (diviseur entier non nul < 10)
+OK    151/2 / 5 = 151/10 exact (diviseur entier non nul < 10)
+OK    ordre de grandeur 75,5/5 ~ 15 (76/5 = 15,2)
+OK    5628 = 28 x 201 + 0 (diviseur entier < 100, reste < diviseur)
+TOUT EST VERIFIE

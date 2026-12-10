@@ -1,0 +1,63 @@
+=== Exercice 1 : division euclidienne ===
+OK    Ex1 Q1 (vocabulaire) : diviseur 9 entier et < 100 (cadre 6ème)
+OK    Ex1 Q1 (vocabulaire) : 247 = 9 x 27 + 4, reste 4 < 9 (attendu q=27, r=4)
+OK    Ex1 Q1 (vocabulaire) : égalité de contrôle 9 x 27 + 4 = 247
+OK    Ex1 Q2a : diviseur 7 entier et < 100 (cadre 6ème)
+OK    Ex1 Q2a : 4215 = 7 x 602 + 1, reste 1 < 7 (attendu q=602, r=1)
+OK    Ex1 Q2a : égalité de contrôle 7 x 602 + 1 = 4215
+OK    Ex1 Q2b : diviseur 23 entier et < 100 (cadre 6ème)
+OK    Ex1 Q2b : 1958 = 23 x 85 + 3, reste 3 < 23 (attendu q=85, r=3)
+OK    Ex1 Q2b : égalité de contrôle 23 x 85 + 3 = 1958
+     Multiples de 23 utiles (coup de pouce) : [23, 46, 69, 92, 115, 138, 161, 184, 207]
+=== Exercice 2 : division décimale ===
+OK    Ex2 Q1 : 45.6 ÷ 10 = 4.56 (attendu 4.56)
+OK    Ex2 Q1 : 7.2 ÷ 100 = 0.072 (attendu 0.072)
+OK    Ex2 Q1 : 318 ÷ 1000 = 0.318 (attendu 0.318)
+OK    Ex2 Q2a : diviseur 7 entier non nul et < 10 (cadre 6ème)
+OK    Ex2 Q2a : quotient décimal exact (la division s'arrête)
+OK    Ex2 Q2a : 87.5 ÷ 7 = 12.5 (attendu 12.5)
+OK    Ex2 Q2b : diviseur 4 entier non nul et < 10 (cadre 6ème)
+OK    Ex2 Q2b : quotient décimal exact (la division s'arrête)
+OK    Ex2 Q2b : 9 ÷ 4 = 2.25 (attendu 2.25)
+OK    Ex2 Q3 : ordre de grandeur 56 ÷ 4 = 14, donc 1,41 est aberrant
+OK    Ex2 Q3 (quotient correct) : diviseur 4 entier non nul et < 10 (cadre 6ème)
+OK    Ex2 Q3 (quotient correct) : quotient décimal exact (la division s'arrête)
+OK    Ex2 Q3 (quotient correct) : 56.4 ÷ 4 = 14.1 (attendu 14.1)
+OK    Ex2 Q3 : 4 x 1,41 = 5,64 ≠ 56,4 (virgule mal placée)
+=== Exercice 3 : problèmes, division euclidienne ===
+OK    Ex3 Q1 (croissants, quotition) : diviseur 12 entier et < 100 (cadre 6ème)
+OK    Ex3 Q1 (croissants, quotition) : 350 = 12 x 29 + 2, reste 2 < 12 (attendu q=29, r=2)
+OK    Ex3 Q1 (croissants, quotition) : égalité de contrôle 12 x 29 + 2 = 350
+OK    Ex3 Q2 (cars, quotition) : diviseur 48 entier et < 100 (cadre 6ème)
+OK    Ex3 Q2 (cars, quotition) : 260 = 48 x 5 + 20, reste 20 < 48 (attendu q=5, r=20)
+OK    Ex3 Q2 (cars, quotition) : égalité de contrôle 48 x 5 + 20 = 260
+OK    Ex3 Q2 : reste non nul donc 6 cars nécessaires
+OK    Ex3 Q2 : 5 cars (240 places) insuffisants, 6 cars (288 places) suffisants
+=== Exercice 4 : problèmes, division décimale ===
+OK    Ex4 Q1 (corde, partition, en m) : diviseur 6 entier non nul et < 10 (cadre 6ème)
+OK    Ex4 Q1 (corde, partition, en m) : quotient décimal exact (la division s'arrête)
+OK    Ex4 Q1 (corde, partition, en m) : 13.8 ÷ 6 = 2.3 (attendu 2.3)
+OK    Ex4 Q2 (lot de 8, en €) : diviseur 8 entier non nul et < 10 (cadre 6ème)
+OK    Ex4 Q2 (lot de 8, en €) : quotient décimal exact (la division s'arrête)
+OK    Ex4 Q2 (lot de 8, en €) : 14.40 ÷ 8 = 1.8 (attendu 1.8)
+OK    Ex4 Q2 (lot de 3, en €) : diviseur 3 entier non nul et < 10 (cadre 6ème)
+OK    Ex4 Q2 (lot de 3, en €) : quotient décimal exact (la division s'arrête)
+OK    Ex4 Q2 (lot de 3, en €) : 5.70 ÷ 3 = 1.9 (attendu 1.9)
+OK    Ex4 Q2 : 1,80 € < 1,90 €, le lot de 8 est le plus avantageux
+=== Bonus ===
+OK    Bonus : entiers de quotient 12 dans la division par 7 : [84, 85, 86, 87, 88, 89, 90]
+OK    Bonus : 91 = 7 x 13, ne convient pas
+OK    Extension (quotient 40, plus grand reste) : diviseur 23 entier et < 100 (cadre 6ème)
+OK    Extension (quotient 40, plus grand reste) : 942 = 23 x 40 + 22, reste 22 < 23 (attendu q=40, r=22)
+OK    Extension (quotient 40, plus grand reste) : égalité de contrôle 23 x 40 + 22 = 942
+=== Barème ===
+OK    Communiquer (toute la copie) : détail [2] = 2 = en-tête 2
+OK    Exercice 1 : détail [1, 1.5, 1.5, 1] = 5.0 = en-tête 5
+OK    Exercice 2 : détail [1.5, 1, 1, 1.5] = 5.0 = en-tête 5
+OK    Exercice 3 : détail [1.5, 2.5] = 4.0 = en-tête 4
+OK    Exercice 4 : détail [0.5, 1, 2.5] = 4.0 = en-tête 4
+OK    Total du barème = 20.0 (bonus de 1 point à part)
+OK    Niveaux pour un exercice sur 5 : chaque note au demi-point a un niveau unique
+OK    Niveaux pour un exercice sur 4 : chaque note au demi-point a un niveau unique
+
+RESULTAT : TOUT EST VERIFIE

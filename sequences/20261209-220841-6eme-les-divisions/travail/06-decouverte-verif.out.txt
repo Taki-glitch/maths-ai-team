@@ -1,0 +1,89 @@
+== S1 : Les roses ==
+OK    95 = 7 x 13 + 4 (diviseur entier < 10, reste < diviseur)
+OK    bande des multiples de 7 : [7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84, 91, 98]
+OK    12 bouquets : 95 - 84 = 11 roses, 11 >= 7 donc on peut faire un bouquet de plus
+OK    soustractions itérées : 13 fois 7 retirés de 95 laissent 4
+OK    calculatrice 95 / 7 = 13,57... (non décimal, ne s'arrête pas)
+OK    distribution : 10 roses par vase utilisent 70 roses, il en reste 25
+== S2 : Les cartes postales ==
+OK    3128 = 24 x 130 + 8 (diviseur entier < 100, reste < diviseur)
+OK    table des multiples de 24 : [24, 48, 72, 96, 120, 144, 168, 192, 216]
+OK    ordre de grandeur : 24 x 100 = 2400 <= 3128 < 24000 = 24 x 1000 donc quotient à 3 chiffres
+     étapes (partiel, chiffre, reste) : [(3, 0, 3), (31, 1, 7), (72, 3, 0), (8, 0, 8)]
+OK    étapes posées : 31 -> 1 reste 7 ; 72 -> 3 reste 0 ; 8 -> 0 reste 8
+OK    24 x 1 = 24 ; 24 x 3 = 72
+OK    erreur zéro oublié : 24 x 13 + 8 = 320 (différent de 3128)
+OK    vérification : 24 x 130 = 3120 ; 3120 + 8 = 3128
+OK    Vert : 24 x 5 = 120 puis 24 x 10 = 240 ; 24 x 100 = 2400
+== S3 : Partager 7 euros ==
+OK    7.0 / 4 = 1.75 exact (diviseur entier non nul < 10)
+OK    7 = 4 x 1 + 3 (diviseur entier < 10, reste < diviseur)
+OK    30 = 4 x 7 + 2 (diviseur entier < 10, reste < diviseur)
+OK    20 = 4 x 5 + 0 (diviseur entier < 10, reste < diviseur)
+OK    3 euros = 30 pièces de 10 c ; 20 c = 20 pièces de 1 c
+OK    1 euro + 7 x 10 c + 5 x 1 c = 1,75 euro
+OK    vérification : 1,75 x 4 = 7
+OK    en centimes : 700 / 4 = 175
+OK    erreur : '1 reste 3' ou '1,3' : 1,3 x 4 = 5,2 (différent de 7)
+OK    43.2 / 8 = 5.4 exact (diviseur entier non nul < 10)
+OK    43 = 8 x 5 + 3 (diviseur entier < 10, reste < diviseur)
+OK    32 = 8 x 4 + 0 (diviseur entier < 10, reste < diviseur)
+OK    vérification : 5,4 x 8 = 43,2
+OK    erreur virgule : 0,54 x 8 = 4,32 et 54 x 8 = 432
+OK    ordre de grandeur : 40 / 8 = 5
+== S4 : Le jus d'orange ==
+OK    1,5 L = 150 cL ; 1,25 L = 125 cL
+OK    150.0 / 8 = 18.75 exact (diviseur entier non nul < 10)
+OK    150 = 8 x 18 + 6 (diviseur entier < 10, reste < diviseur)
+OK    60 = 8 x 7 + 4 (diviseur entier < 10, reste < diviseur)
+OK    40 = 8 x 5 + 0 (diviseur entier < 10, reste < diviseur)
+OK    vérification A : 18,75 x 8 = 150
+OK    125 = 20 x 6 + 5 (diviseur entier < 100, reste < diviseur)
+OK    B : 6 verres pleins (6 x 20 = 120 cL, il reste 5 cL < 20)
+OK    75 = 8 x 9 + 3 (diviseur entier < 10, reste < diviseur)
+OK    C : 9 plateaux portent 72 verres, il en reste 3 -> 10 plateaux
+OK    6.0 / 8 = 0.75 exact (diviseur entier non nul < 10)
+OK    D : vérification 0,75 x 8 = 6
+OK    D erreur sens : 8 / 6 = 1,33... non décimal
+== S5 : Le détective des divisions ==
+OK    4872 = 8 x 609 + 0 (diviseur entier < 10, reste < diviseur)
+OK    ordre de grandeur : 4 800 / 8 = 600 ; 69 x 8 = 552 très loin de 4 872
+OK    75.5 / 5 = 15.1 exact (diviseur entier non nul < 10)
+OK    ordre de grandeur : 75 / 5 = 15 ; 1,51 x 5 = 7,55
+OK    63.6 / 6 = 10.6 exact (diviseur entier non nul < 10)
+OK    ordre de grandeur : 60 / 6 = 10 ; 10,6 x 6 = 63,6 (juste)
+OK    5628 = 28 x 201 + 0 (diviseur entier < 100, reste < diviseur)
+OK    ordre de grandeur : 5 600 / 28 = 200 ; 21 x 28 = 588 très loin de 5 628
+OK    nombre de chiffres : 8 x 100 = 800 <= 4872 < 8000 ; 28 x 100 = 2800 <= 5628 < 28000
+OK    bilan : 4 872 / 8 -> quotient à 3 chiffres ; 69 n'en a que 2
+== Valeurs complémentaires (procédures, erreurs, différenciation) ==
+OK    S1 rapides : 7 x 13 = 91 ; 7 x 13 + 6 = 97 (6 < 7)
+OK    S1 essais : 7 x 10 = 70, reste 25 ; 7 x 3 = 21
+OK    S2 rapides : 24 x 130 + 23 = 3143, quotient 130
+OK    S2 essai : 24 x 4 = 96
+OK    S3 essais : 1,5 x 4 = 6 ; 1,8 x 4 = 7,2
+OK    S3 rapides : 7 / 8 = 0,875 (pas au centième près)
+OK    S3 : 1 euro + 7 x 0,1 + 5 x 0,01 = 1,75
+OK    15 = 8 x 1 + 7 (diviseur entier < 10, reste < diviseur)
+OK    70 = 8 x 8 + 6 (diviseur entier < 10, reste < diviseur)
+OK    S4 erreurs : 125 / 20 = 6,25 ; 75 / 8 = 9,375 ; 1,5 / 8 = 0,1875
+OK    S4 B : 20, 40, ..., 120 (6 additions)
+OK    S4 D : 600 c / 8 = 75 c
+OK    S5 : 48 / 8 = 6 ; 56 / 28 = 2
+OK    S5 : 609 x 8 = 4872 ; 15,1 x 5 = 75,5 ; 201 x 28 = 5628
+== Cadre et nombres de l'évaluation ==
+OK    95 / 7 n'est pas une division de l'évaluation
+OK    3128 / 24 n'est pas une division de l'évaluation
+OK    7 / 4 n'est pas une division de l'évaluation
+OK    43.2 / 8 n'est pas une division de l'évaluation
+OK    150 / 8 n'est pas une division de l'évaluation
+OK    125 / 20 n'est pas une division de l'évaluation
+OK    75 / 8 n'est pas une division de l'évaluation
+OK    6 / 8 n'est pas une division de l'évaluation
+OK    4872 / 8 n'est pas une division de l'évaluation
+OK    75.5 / 5 n'est pas une division de l'évaluation
+OK    63.6 / 6 n'est pas une division de l'évaluation
+OK    5628 / 28 n'est pas une division de l'évaluation
+OK    aucun diviseur non entier ; diviseurs < 100 (euclidienne), < 10 (décimale)
+
+TOUT EST VERIFIE
