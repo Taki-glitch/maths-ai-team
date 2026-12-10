@@ -1,0 +1,131 @@
+"""Non-régression du skill allégé `agents-prof-maths-eco` (le skill original reste intact)."""
+import hashlib
+import re
+import zipfile
+
+import pytest
+
+from maths_ai_team.paths import ROOT, SKILL_DIR
+
+ECO = ROOT / "skills" / "agents-prof-maths-eco"
+ECO_ARCHIVE = ROOT / "agents-prof-maths-eco.skill"
+
+
+def _sha(p):
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+
+def _tokens(paths):
+    return sum(len(p.read_text(encoding="utf-8")) for p in paths) / 3.5
+
+
+def test_frontmatter_and_name():
+    txt = (ECO / "SKILL.md").read_text(encoding="utf-8")
+    assert txt.startswith("---\nname: agents-prof-maths-eco\n")
+    assert "description:" in txt.split("---")[1]
+
+
+def test_skill_md_is_short():
+    n = len((ECO / "SKILL.md").read_text(encoding="utf-8").splitlines())
+    assert n <= 90, f"SKILL.md trop long : {n} lignes"
+
+
+def test_every_path_cited_in_skill_md_exists():
+    txt = (ECO / "SKILL.md").read_text(encoding="utf-8")
+    cites = re.findall(r"`((?:references|scripts|assets)/[^`\s]+?)`", txt)
+    assert cites
+    manquants = [c for c in cites if "<" not in c and "..." not in c and "*" not in c and not (ECO / c).exists()]
+    assert manquants == []
+
+
+def test_routing_table_files_exist():
+    """Chaque fiche d'agent 01..14 existe et est citée dans la table de routage."""
+    txt = (ECO / "SKILL.md").read_text(encoding="utf-8")
+    fiches = sorted((ECO / "references" / "agents").glob("*.md"))
+    assert len(fiches) == 14
+    for f in fiches:
+        assert f.name[:2] in txt or f.name in txt, f"{f.name} absent du routage"
+
+
+def test_teacher_scripts_and_programmes_unchanged():
+    for name in ("md_to_docx.py", "validate_seq_json.py", "check_hors_programme.py"):
+        assert _sha(ECO / "scripts" / name) == _sha(SKILL_DIR / "scripts" / name), name
+    assert _sha(ECO / "assets" / "reference.docx") == _sha(SKILL_DIR / "assets" / "reference.docx")
+    for p in (SKILL_DIR / "references" / "programmes").iterdir():
+        assert _sha(ECO / "references" / "programmes" / p.name) == _sha(p), p.name
+
+
+def test_dev_tools_not_packaged():
+    assert not (ECO / "scripts" / "build_reference_docx.py").exists()
+    assert not list(ECO.rglob("__pycache__"))
+
+
+def test_common_block_deduplicated():
+    for f in (ECO / "references" / "agents").glob("*.md"):
+        assert "Entrées communes" not in f.read_text(encoding="utf-8"), f.name
+
+
+def test_lazy_loading_rule_present():
+    txt = (ECO / "SKILL.md").read_text(encoding="utf-8")
+    assert "UNIQUEMENT" in txt and "un seul appel parallèle" in txt
+    assert "hors_programme.json" in txt
+
+
+# Règles métier du professeur qui ne doivent pas disparaître dans la version allégée.
+REGLES = [
+    ("references/agents/02-evaluation.md", ["20 exactement", "2 pts", "4 niveaux", "Correction détaillée"]),
+    ("references/agents/10-createdocmaths.md", ["Somme des durées des phases", "imgs", "$...$", "validate_seq_json.py", "`prete`"]),
+    ("references/agents/01-programme-bo.md", ["< 15 mots", "source non trouvée dans le dossier", "limites explicites"]),
+    ("references/agents/12-cahier-de-textes.md", ["Texte brut", "École Directe ou Pronote"]),
+    ("references/agents/13-bibliotheque.md", ["« Oui »", "2 occurrences", "canEdit", "lecture seule"]),
+    ("references/agents/14-feuille-de-route.md", ["Ne pas recopier les énoncés", "FEUILLE DE ROUTE"]),
+    ("references/agents/05-exercices.md", ["Vert", "Bleu", "Rouge", "vérifiés par code"]),
+    ("references/agents/09-relecteur.md", ["Ne rien modifier", "bloquant"]),
+    ("references/agents/07-tache-complexe.md", ["coopérative", "jetons"]),
+    ("references/agents/06-questions-flash.md", ["année précédente", "4-6 questions"]),
+    ("references/charte-graphique.md", ["#1F3A5F", "md_to_docx.py", "Calibri"]),
+    ("SKILL.md", ["Aucune donnée d'élève", "check_hors_programme.py", "discriminant", "Noms de fichiers"]),
+]
+
+
+@pytest.mark.parametrize("rel,phrases", REGLES)
+def test_business_rules_preserved(rel, phrases):
+    txt = (ECO / rel).read_text(encoding="utf-8")
+    for ph in phrases:
+        assert ph in txt, f"« {ph} » a disparu de {rel}"
+
+
+def test_validator_accepts_fixture_with_eco_scripts():
+    import subprocess
+    import sys
+
+    fixture = ROOT / "tests" / "fixtures" / "sequence_fixture_valide.json"
+    r = subprocess.run(
+        [sys.executable, "-I", str(ECO / "scripts" / "validate_seq_json.py"), str(fixture)],
+        capture_output=True, text=True,
+    )
+    assert r.returncode == 0, r.stdout + r.stderr
+
+
+def test_weight_reduced_for_full_sequence():
+    """Séquence complète : au moins 25 % de tokens lus en moins que l'original."""
+    def lus(root, agents_files, extras):
+        return [root / "SKILL.md"] + [root / "references" / "agents" / a for a in agents_files] + [root / "references" / e for e in extras]
+
+    ag = sorted(p.name for p in (ECO / "references" / "agents").glob("*.md"))
+    orig = lus(SKILL_DIR, ag, ["niveaux.md", "fiche-chapitre.md", "style-prof.md", "charte-graphique.md",
+                                "json-createdocmaths.md", "bibliotheque-drive.md", "programmes/00-principes.md",
+                                "programmes/6eme_divisions.md"])
+    eco = lus(ECO, ag, ["niveaux.md", "style-prof.md", "charte-graphique.md", "programmes/00-principes.md",
+                        "programmes/6eme_divisions.md"])
+    assert _tokens(eco) < 0.75 * _tokens(orig)
+
+
+def test_archive_matches_directory():
+    if not ECO_ARCHIVE.exists():
+        pytest.skip("archive non construite : python3 -I tools/build_eco_skill.py")
+    with zipfile.ZipFile(ECO_ARCHIVE) as z:
+        in_zip = {i.filename.removeprefix("agents-prof-maths-eco/"): hashlib.sha256(z.read(i)).hexdigest()
+                  for i in z.infolist() if not i.is_dir()}
+    on_disk = {p.relative_to(ECO).as_posix(): _sha(p) for p in ECO.rglob("*") if p.is_file()}
+    assert in_zip == on_disk

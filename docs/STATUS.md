@@ -22,6 +22,8 @@
 | Formulaire d'issue « Nouvelle séquence » | **Structure testée** | affichage dans GitHub non vérifié ; actif seulement après fusion dans main |
 | Workflow `sequence-issue.yml` (Claude Code depuis une issue) | **Non testé** | exige l'app Claude, un secret, des droits Actions ; voir `docs/GITHUB.md` |
 | `/mission` guidée (questions à choix) | **Non testée** | texte de la commande modifié, jamais exécuté dans Claude Code |
+| Skill allégé `agents-prof-maths-eco` (structure, règles métier, scripts identiques) | **Testé** | `tests/test_eco_skill.py` ; original vérifié intact par `verify-skill` ; gain mesuré −26 à −37 % de tokens lus (estimation) |
+| Skill éco sur une séquence réelle (qualité des documents) | **Non testé** | à comparer avec la mission `20261209-220841-6eme-les-divisions` ; voir `docs/OPTIMISATION.md` |
 | Automatisations permanentes (cron, planification) | **Volontairement absentes** | demandé |
 
 ## Limites connues

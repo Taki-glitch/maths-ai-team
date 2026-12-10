@@ -1,0 +1,40 @@
+{
+  "_doc": "Termes à surveiller par chapitre. 'explicite' = le programme dit que ce n'est pas au programme (sévérité haute). 'non_liste' = absent du programme du niveau (sévérité moyenne, à confirmer avec le professeur). Les motifs sont des expressions régulières insensibles à la casse.",
+  "6eme_divisions": {
+    "explicite": [],
+    "non_liste": [
+      {"motif": "diviseur d[ée]cimal|diviser par (un )?(nombre )?d[ée]cimal", "raison": "Division par un décimal : non listée en 6ème (diviseur entier < 10 pour les décimaux)."},
+      {"motif": "\\bPGCD\\b|algorithme d.Euclide", "raison": "PGCD et algorithme d'Euclide : non listés en 6ème."},
+      {"motif": "divisible par (3|9|trois|neuf)|crit[èe]re.{0,20}(3|9)\\b", "raison": "Critères de divisibilité par 3 et 9 : non listés en cycle 3 (2, 5, 10 seulement)."},
+      {"motif": "diviseur (de|à) (deux|2|trois|3) chiffres|diviseur ≥ ?100", "raison": "Diviseur ≥ 100 : au-delà du cadre 6ème (< 100)."}
+    ]
+  },
+  "5eme_relatifs": {
+    "explicite": [],
+    "non_liste": [
+      {"motif": "r[èe]gle des signes|produit de deux (nombres )?relatifs|multiplier.{0,20}relatifs|diviser.{0,20}relatifs|multiplication de relatifs", "raison": "Multiplication/division de relatifs : programme de 4ème."},
+      {"motif": "relatifs?.{0,30}fractions? n[ée]gatives?|fraction n[ée]gative", "raison": "Opérations sur fractions négatives : non attendues en 5ème."},
+      {"motif": "puissance.{0,20}relatif|racine carr[ée]e", "raison": "Hors niveau 5ème."}
+    ]
+  },
+  "3eme_equations": {
+    "explicite": [],
+    "non_liste": [
+      {"motif": "discriminant|\\bdelta\\b|Δ", "raison": "Discriminant : non listé au cycle 4."},
+      {"motif": "trin[ôo]me|second degr[ée]|forme canonique", "raison": "Second degré : non listé en 3ème (seul x² = a est attendu)."},
+      {"motif": "syst[èe]me d.[ée]quations|syst[èe]me de deux [ée]quations", "raison": "Systèmes : non mentionnés dans les extraits du dossier ; à confirmer."},
+      {"motif": "\\bPGCD\\b", "raison": "Hors chapitre."}
+    ]
+  },
+  "1ere_modelisation_quadratique": {
+    "explicite": [
+      {"motif": "discriminant|\\bdelta\\b|Δ|b\\s*²\\s*[-−]\\s*4\\s*a\\s*c|b\\^2\\s*-\\s*4ac", "raison": "Le programme précise que le calcul des racines à l'aide du discriminant ne figure pas au programme."}
+    ],
+    "non_liste": [
+      {"motif": "forme canonique", "raison": "Forme canonique : non listée dans la partie Modélisation quadratique."},
+      {"motif": "[-−]\\s*b\\s*/\\s*\\(?2\\s*a\\)?|\\\\frac\\{\\s*-\\s*b\\s*\\}\\{\\s*2\\s*a\\s*\\}", "raison": "Formule de l'abscisse du sommet : « aucune formule n'est attendue » ; passer par f(x)=c et la symétrie."},
+      {"motif": "somme et produit des racines|relations? coefficients[- ]racines", "raison": "Non listé."},
+      {"motif": "dérivée|nombre dérivé", "raison": "Hors chapitre (étudié ailleurs, ne pas utiliser pour le sommet)."}
+    ]
+  }
+}
