@@ -50,7 +50,6 @@ def test_routing_table_files_exist():
 def test_teacher_scripts_and_programmes_unchanged():
     for name in ("md_to_docx.py", "validate_seq_json.py", "check_hors_programme.py"):
         assert _sha(ECO / "scripts" / name) == _sha(SKILL_DIR / "scripts" / name), name
-    assert _sha(ECO / "assets" / "reference.docx") == _sha(SKILL_DIR / "assets" / "reference.docx")
     for p in (SKILL_DIR / "references" / "programmes").iterdir():
         assert _sha(ECO / "references" / "programmes" / p.name) == _sha(p), p.name
 
@@ -129,3 +128,53 @@ def test_archive_matches_directory():
                   for i in z.infolist() if not i.is_dir()}
     on_disk = {p.relative_to(ECO).as_posix(): _sha(p) for p in ECO.rglob("*") if p.is_file()}
     assert in_zip == on_disk
+
+
+STYLES_CHARTE = [
+    "Objectif", "Activite", "Coup de pouce", "Question bilan", "Encadre Definition", "Encadre Propriete",
+    "Encadre Methode", "Encadre Exemple", "Encadre Remarque", "Encadre Attention", "Encadre A retenir",
+    "Parcours Vert", "Parcours Bleu", "Parcours Rouge", "Correction", "Evaluation Titre", "Bareme",
+    "Note fine", "Mot cle", "Mot a trou",
+]
+
+
+def test_reference_docx_has_every_charte_style():
+    """Le nouveau modèle Word garde les mêmes noms de styles que la charte d'origine."""
+    from docx import Document
+
+    def noms(path):
+        return {s.name for s in Document(str(path)).styles}
+
+    eco, orig = noms(ECO / "assets" / "reference.docx"), noms(SKILL_DIR / "assets" / "reference.docx")
+    assert [s for s in STYLES_CHARTE if s not in eco] == []
+    assert [s for s in STYLES_CHARTE if s not in orig] == []  # même liste que l'original
+    charte = (ECO / "references" / "charte-graphique.md").read_text(encoding="utf-8")
+    assert [s for s in STYLES_CHARTE if f"`{s}`" not in charte and s not in charte] == []
+
+
+def test_md_to_docx_renders_with_v2_template(tmp_path):
+    import subprocess
+    import sys
+
+    md = tmp_path / "t.md"
+    md.write_text(
+        "---\ntitle: Test\nsubtitle: sous-titre\n---\n\n# Partie\n\n"
+        '::: {custom-style="Encadre Definition"}\n**Définition.** Un mot.\n:::\n\n'
+        '::: {custom-style="Parcours Vert"}\nParcours Vert\n:::\n\nCalcul $a+b$.\n',
+        encoding="utf-8",
+    )
+    out = tmp_path / "t.docx"
+    r = subprocess.run([sys.executable, "-I", str(ECO / "scripts" / "md_to_docx.py"), str(md), str(out),
+                        "--niveau", "6ème", "--chapitre", "Test", "--entete-eleve"],
+                       capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    from docx import Document
+    doc = Document(str(out))
+    used = {p.style.name for p in doc.paragraphs}
+    assert {"Encadre Definition", "Parcours Vert"} <= used
+
+
+def test_drive_delivery_procedure_documented():
+    txt = (ECO / "SKILL.md").read_text(encoding="utf-8")
+    for ph in ("disableConversionToGoogleType", "sha256sum", "04_Cours", "06_Exercices", "07_Evaluation", "viewUrl"):
+        assert ph in txt, ph

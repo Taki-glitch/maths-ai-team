@@ -9,6 +9,9 @@ Documents harmonisés, lisibles, imprimables en noir et blanc, modifiables dans 
 - **Jamais d'information par la couleur seule** : chaque encadré commence par un mot (Définition, Propriété, Méthode…).
 - **Aéré** : un énoncé par bloc, espace pour répondre, consignes courtes.
 - **Formules** : LaTeX `$...$` dans le Markdown → équations Word natives.
+- **Rendu v2** : titre en texte marine avec filet (pas d'aplat), interlignage 1,08, parcours Vert/Bleu/Rouge en teinte claire + barre colorée (lisibles en noir et blanc), tableaux avec marges internes, pied « Page N / M ».
+- **Encadrés** : un encadré = une idée, écrite en phrases ; pas de liste à puces dedans (elle sortirait du cadre).
+- **`--entete-eleve`** (bandeau Nom/Prénom/Classe) : évaluations et documents à rendre seulement, pas pour cours ni corrigés.
 
 ## Styles : blocs `::: {custom-style="..."}`
 | Style | Usage |
@@ -37,7 +40,7 @@ Titre : champs `title` et `subtitle` du bloc YAML en tête. Sections : `#`, `##`
 - **Découverte** : `Objectif` → `Activite` (questions numérotées) → `Coup de pouce` → `Question bilan`.
 - **Cours** : titre → (lycée : activité fil rouge) → `# I.`, `# II.` avec `Encadre Definition/Propriete/Methode/Exemple/A retenir` ; phrase d'objectif en tête.
 - **Exercices** : `Parcours Vert` → `Bleu` → `Rouge`, exercices numérotés ; corrigés dans un fichier séparé (`Correction`).
-- **Évaluation** : `--entete-eleve` (bandeau Nom, Prénom, Classe) ; titre, durée, calculatrice, note ; barème « Communiquer » (tableau) ; `Evaluation Titre` + points entre crochets ; correction et barème en fichier séparé.
+- **Évaluation** : `--entete-eleve` (bandeau Nom, Prénom, Classe ; ne pas répéter de ligne « Nom : … » dans le Markdown) ; titre, durée, calculatrice, note ; barème « Communiquer » (tableau) ; `Evaluation Titre` + points entre crochets ; correction et barème en fichier séparé.
 - **Tâche complexe** : `Objectif`, énoncé (`Activite`), cartes `Coup de pouce` numérotées, grille d'évaluation (tableau).
 - **Cahier modèle** : cours + activités complétées, mêmes styles.
 

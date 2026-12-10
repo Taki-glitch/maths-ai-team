@@ -7,10 +7,10 @@ Estimation à 3,5 caractères par token (approximative, pas un décompte exact).
 
 | Parcours | Original | Éco | Écart |
 |---|---|---|---|
-| Séquence complète 6ème (tous les agents) | ~19 200 | ~13 300 | −30 % |
-| Un seul cours | ~4 000 | ~3 000 | −26 % |
-| Cahier de textes seul | ~2 700 | ~1 800 | −35 % |
-| Export JSON CreateDocMaths seul | ~3 800 | ~2 400 | −37 % |
+| Séquence complète 6ème (tous les agents) | ~19 200 | ~13 900 | −27 % |
+| Un seul cours | ~4 000 | ~3 400 | −16 % |
+| Cahier de textes seul | ~2 700 | ~2 200 | −19 % |
+| Export JSON CreateDocMaths seul | ~3 800 | ~2 800 | −26 % |
 
 **Constat honnête** : le skill d'origine était déjà raisonnable (SKILL.md ≈ 2 200 tokens). Le poids statique n'est donc qu'une partie de la consommation. Le reste vient du travail lui-même : texte généré (cours, exercices, évaluation), scripts de vérification écrits à chaque étape, agents lancés en parallèle (chacun relit sa fiche, la fiche chapitre, le plan…), longueur du fil de conversation, modèle et réflexion étendue.
 
@@ -19,6 +19,10 @@ Estimation à 3,5 caractères par token (approximative, pas un décompte exact).
 - **B. Fusions utiles seulement** (fichiers lus ensemble) : `fiche-chapitre.md` → dans `01-programme-bo.md` ; `json-createdocmaths.md` → dans `10-createdocmaths.md` ; `bibliotheque-drive.md` + ids Drive de `SKILL.md` → dans `13-bibliotheque.md`. Pas de fusion de `charte-graphique` / `style-prof` : ils ne servent pas aux mêmes étapes. Style télégraphique partout. Doublon supprimé : limites de la quadratique (déjà dans `programmes/1ere_modelisation_quadratique.md`).
 - **C. Scripts** : `check_hors_programme.py`, `validate_seq_json.py`, `md_to_docx.py` copiés **à l'identique** (test de hash). Règle explicite : ne jamais ouvrir `hors_programme.json` ni les scripts, seulement lire leur sortie. `build_reference_docx.py` (outil de développement) n'est pas dans le paquet éco.
 - Le schéma JSON reste lisible par Claude (il en a besoin pour écrire le fichier), mais il est compact et placé dans la fiche qui l'utilise.
+
+## 2 bis. Charte graphique v2 et dépôt sur le Drive
+- **Charte v2** : `assets/reference.docx` régénéré par `python3 tools/build_reference_docx_eco.py` (réutilise les fonctions du script du professeur, sans le modifier). Mêmes noms de styles : le Markdown des agents ne change pas. Titre sans aplat, interlignage 1,08, parcours en teinte claire + barre, tableaux aérés, pied « Page N / M ». Coût : environ +1 page sur un cours de 6 pages.
+- **Dépôt Drive** : la procédure est dans `SKILL.md` (dossier du chapitre, sous-dossiers `01_` à `10_`, dépôt .docx sans conversion, nouveaux fichiers seulement).
 
 ## 3. Habitudes d'usage (D), hors dépôt
 - **1 tâche = 1 conversation**, à condition que l'état vive dans des fichiers : fiche chapitre, plan de séquence, JSON dans le dossier du chapitre du Drive. Chaque nouvelle conversation relit ces fichiers, pas l'historique.

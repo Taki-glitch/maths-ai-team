@@ -46,7 +46,7 @@ Prof de maths (6ème, 5ème, 3ème, 1ère TC). Chapitre donné (ex. « Les divis
 | 6 Production, agents **en parallèle** (outil Agent) : Découverte `03`, Cours `04`, Exercices `05`, Questions flash `06`, Tâche complexe `07` (si prévue), Figures `08` (si besoin). Donner à chacun sa fiche, la fiche chapitre, le plan, les extraits de sources | la fiche de l'agent lancé uniquement + `style-prof.md` + `charte-graphique.md` si Word |
 | 7 Relecteur `09` : exactitude, programme, cohérence, durées ; corriger avant de continuer | `agents/09-relecteur.md` |
 | 8 Exports (selon demande) | voir ci-dessous |
-| 9 Livraison | rien (ids Drive dans `13-bibliotheque.md`) |
+| 9 Livraison sur le Drive (procédure ci-dessous) | `agents/13-bibliotheque.md` (ids des dossiers) si pas déjà lu |
 
 Fichiers sous `references/agents/` (préfixe omis dans la table).
 
@@ -56,4 +56,10 @@ Fichiers sous `references/agents/` (préfixe omis dans la table).
 - JSON CreateDocMaths : `agents/10-createdocmaths.md` (schéma inclus) puis `python3 -I scripts/validate_seq_json.py fichier.json` ; corriger sur la seule sortie jusqu'à 0 erreur.
 - Cahier modèle : `agents/11-cahier-modele.md`. Cahier de textes : `agents/12-cahier-de-textes.md`. Feuille de route : `agents/14-feuille-de-route.md`.
 
-**Livraison** : nouveaux fichiers seulement dans le dossier du chapitre du Drive, puis envoi des fichiers avec 1-2 phrases (production, points à vérifier par le prof, sources).
+**Livraison sur le Drive du prof (étape 9)** : tout document créé est déposé sur le Drive, jamais seulement dans la conversation.
+1. Dossier : sous le dossier du niveau (ids dans `13-bibliotheque.md`), chercher `Chapitre_<Nom>` (`search_files`, `parentId = '<id>'`) ; absent → `create_file` de type dossier `application/vnd.google-apps.folder`, puis ses sous-dossiers `01_Fiche_chapitre`, `02_Sequence_JSON`, `03_Seances`, `04_Cours`, `05_Activites_decouverte`, `06_Exercices`, `07_Evaluation`, `08_Taches_complexes`, `09_Cahier_modele`, `10_Cahier_de_textes` (ne créer que ceux utiles).
+2. Rangement : fiche chapitre → 01 ; JSON → 02 ; cours → 04 ; découverte → 05 ; exercices et corrigés → 06 ; évaluation sujet et correction → 07 ; tâche complexe → 08 ; cahier modèle → 09 ; cahier de textes → 10 ; questions flash et feuille de route → racine du chapitre.
+3. Dépôt d'un .docx **sans conversion** (styles et équations Word conservés) : `sha256sum fichier.docx`, puis `create_file` avec `title` (`6eme_Divisions_Cours_v1.docx`), `parentId`, `contentMimeType` `application/vnd.openxmlformats-officedocument.wordprocessingml.document`, `base64Content` = `sha256:<hex>:<chemin absolu>`, `disableConversionToGoogleType` = true. JSON : `contentMimeType` `application/json`, même principe.
+4. Nouveaux fichiers seulement, jamais d'écrasement (nouvelle version = `_v2`). Vérifier que la taille déposée = taille locale.
+5. Conversion en Google Doc seulement si le prof la demande.
+6. Réponse finale : liens Drive des fichiers (`viewUrl`), 1-2 phrases (production, points à vérifier par le prof), sources.
