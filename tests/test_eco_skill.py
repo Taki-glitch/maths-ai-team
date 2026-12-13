@@ -119,7 +119,7 @@ def test_weight_reduced_for_full_sequence():
                                 "programmes/6eme_divisions.md"])
     eco = lus(ECO, ag, ["niveaux.md", "style-prof.md", "charte-graphique.md", "livraison-drive.md",
                         "programmes/00-principes.md", "programmes/6eme_divisions.md"])
-    assert _tokens(eco) < 0.80 * _tokens(orig)
+    assert _tokens(eco) < 0.82 * _tokens(orig)  # 0,80 avant l'étape conformité (demandée par le prof)
 
 
 def test_archive_matches_directory():

@@ -5,7 +5,7 @@
 
 ## Contrôles
 1. **Exactitude** : tout recalculé par code (corrigés, exemples, valeurs, graphiques, barèmes).
-2. **Programme** : aucune notion, notation ou formule hors programme ; limites de la fiche chapitre respectées.
+2. **Programme** : aucune notion, notation ou formule hors programme ; limites de la fiche chapitre respectées ; **tableau de conformité** relu contre le texte officiel du Drive (≥ 3 citations vérifiées à la page indiquée ; chaque séance rattachée à une capacité ; repères de progression respectés) ; voir `conformite-programme.md`.
 3. **Cohérence** : évaluation = ce qui est vu en cours ; Bleu = niveau du contrôle ; cours reprend les résultats de l'activité ; vocabulaire identique partout.
 4. **Statut des énoncés** distingué (définition, propriété, démonstration).
 5. **Durées** : somme des phases = durée séance ; contenu réaliste ; plan B si retard.

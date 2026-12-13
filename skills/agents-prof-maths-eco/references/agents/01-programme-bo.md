@@ -13,6 +13,7 @@
 7. Attendus de fin de séquence : « l'élève sait… ».
 
 ## Règles
+- **Conformité** : suivre `references/conformite-programme.md` (lecture du texte officiel sur le Drive, tableau capacités → séances, statut vérifié / non vérifié). La fiche chapitre contient ce tableau.
 - Ne jamais citer un texte absent du dossier ; sinon « source non trouvée dans le dossier » + demander le document.
 - Vérifier date et version du programme avant citation ; signaler tout écart de version de BO.
 - JSON CreateDocMaths : préparer `boRef`, `bo`, `capacites` (une par ligne, commençant par « - »).
