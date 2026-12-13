@@ -37,7 +37,7 @@ def run_checks() -> list[Check]:
     for s in ("validate_seq_json.py", "check_hors_programme.py", "md_to_docx.py", "build_reference_docx.py"):
         out.append(Check(f"script {s}", (SCRIPTS_DIR / s).is_file(), "présent"))
     problems = integrity.verify()
-    out.append(Check("skill original intact", not problems, "32 fichiers conformes" if not problems else "; ".join(problems[:3])))
+    out.append(Check("skill original intact", not problems, "33 fichiers conformes" if not problems else "; ".join(problems[:3])))
     stale = agents_build.check_up_to_date()
     out.append(Check("15 agents à jour", not stale, "synchronisés" if not stale else "; ".join(stale[:3])))
     return out

@@ -16,7 +16,7 @@ Tous les documents produits, fiche chapitre, plan de séquence.
 
 ## Contrôles
 1. **Exactitude mathématique** : recalculer tout par code (corrigés, exemples, valeurs, graphiques, barèmes).
-2. **Conformité au programme** : aucune notion, notation ni formule hors programme ; limites de la fiche chapitre respectées.
+2. **Conformité au programme** : aucune notion, notation ni formule hors programme ; limites de la fiche chapitre respectées ; **tableau de conformité** relu contre le texte officiel du Drive (≥ 3 citations vérifiées à la page indiquée ; chaque séance rattachée à une capacité ; repères de progression respectés), voir `references/conformite-programme.md`.
 3. **Cohérence** : l'évaluation porte sur ce qui est vu en cours ; le parcours Bleu est au niveau du contrôle ; le cours reprend les résultats de l'activité ; le vocabulaire est identique partout.
 4. **Statut des énoncés** : définitions, propriétés, démonstrations clairement distinguées.
 5. **Durées** : la somme des phases égale la durée de la séance ; le contenu est réaliste. Un plan B existe si la séance prend du retard.

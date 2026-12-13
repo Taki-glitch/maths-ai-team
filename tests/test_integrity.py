@@ -11,8 +11,8 @@ def test_skill_is_intact():
     assert integrity.verify() == []
 
 
-def test_manifest_covers_32_files():
-    assert len(integrity.read_manifest()) == 32
+def test_manifest_covers_33_files():
+    assert len(integrity.read_manifest()) == 33
 
 
 def test_compare_detects_changes():

@@ -5,7 +5,7 @@ Audit réalisé le 2026-12-09, avant toute modification du dépôt.
 ## Constat
 
 - Archive ZIP valide (`zipfile.testzip()` sans erreur), méthode « store » (non compressée).
-- 32 fichiers, 115489 octets de contenu ; un seul dossier racine `agents-prof-maths/`.
+- 32 fichiers à l'origine (33 depuis l'ajout de conformite-programme.md le 2026-12-13), 115489 octets de contenu ; un seul dossier racine `agents-prof-maths/`.
 - Aucun chemin absolu ni `..` dans l'archive (extraction sûre).
 - L'archive téléversée est **identique** (SHA-256 `2962a9f4…1b7a`) à celle déjà présente à la racine du dépôt.
 - Contenu : 1 `SKILL.md`, 14 fiches agents, 4 scripts Python, 1 gabarit Word, 6 fiches programme + 1 JSON de termes hors programme, et 7 documents de référence.

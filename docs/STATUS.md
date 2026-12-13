@@ -4,7 +4,7 @@
 
 | Fonctionnalité | État | Preuve / limite |
 |---|---|---|
-| Skill original préservé | **Testé** | `verify-skill`, tests d'intégrité (32 fichiers) ; archive racine inchangée |
+| Skill original préservé | **Testé** | `verify-skill`, tests d'intégrité (33 fichiers) ; **modifié le 2026-12-13 à la demande du prof** : ajout de l'étape de conformité (`conformite-programme.md` + 3 lignes dans SKILL.md, agents 01 et 09) ; ancienne archive conservée dans `integrity/archives/` |
 | 14 sous-agents + directeur : fichiers générés | **Testé** | fidélité des fiches, synchronisation, chemins référencés existants |
 | Agents reconnus et exécutés par Claude Code | **Testé** | mission 20261209-220841-6eme-les-divisions : directeur, bibliothèque, programme-bo, évaluation, découverte, cours, exercices, questions flash, relecteur, createdocmaths exécutés ; tâche complexe, figures, cahier modèle, cahier de textes, feuille de route non exécutés |
 | Commande `/mission` | **Testée** | lancée avec arguments (6ème, Les divisions, 5) le 2026-12-09 ; mode guidé sans argument non testé |

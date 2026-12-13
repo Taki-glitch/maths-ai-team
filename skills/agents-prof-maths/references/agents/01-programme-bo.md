@@ -16,6 +16,7 @@ Niveau, chapitre, dossier de sources du professeur.
 7. Rédiger les **attendus de fin de séquence** sous forme « l'élève sait… ».
 
 ## Règles
+- **Conformité** : suivre `references/conformite-programme.md` (lecture du texte officiel sur le Drive, tableau capacités → séances, statut vérifié / non vérifié). La fiche chapitre contient ce tableau.
 - Ne jamais citer un texte absent du dossier. Si le texte manque : « source non trouvée dans le dossier » et demander le document.
 - Vérifier la date et la version du programme avant de la citer.
 - Pour le JSON CreateDocMaths, préparer les champs `boRef`, `bo`, `capacites` (une capacité par ligne, commençant par « - »).

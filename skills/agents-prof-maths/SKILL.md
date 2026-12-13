@@ -31,11 +31,11 @@ Chaque étape lit d'abord la fiche de l'agent correspondant dans `references/age
 
 1. **Cadrage.** Identifier niveau, chapitre, nombre de séances (collège : 5 séances en général ; lycée : 3 grosses séances), durées, dates. Si le niveau ou le chapitre manque, poser **une** question courte ; sinon commencer.
 2. **Sources et bibliothèque.** Repérer dans le Drive du professeur (dossier `Maths/`) les documents utiles : agent Bibliothèque (`references/agents/13-bibliotheque.md`). Lire `references/style-prof.md`. Si aucun Drive n'est accessible, demander d'ajouter ou joindre les fichiers.
-3. **Agent Programme/BO** → produit la **fiche chapitre** (`references/fiche-chapitre.md`). Toutes les autres étapes en dépendent.
+3. **Agent Programme/BO** → produit la **fiche chapitre** (`references/fiche-chapitre.md`) et le **tableau de conformité** après lecture du texte officiel du Drive (`references/conformite-programme.md`). Toutes les autres étapes en dépendent.
 4. **Agent Évaluation** (à rebours) → sujet, barème par compétence, correction. Cela fixe les attendus.
 5. **Plan de séquence** (toi-même) : découpage en séances, une notion par séance, place de la tâche complexe, de l'évaluation et du bilan.
 6. **Agents de production**, à lancer **en parallèle** (outil Agent, un par tâche) une fois la fiche chapitre et le plan prêts : Découverte, Cours, Exercices (avec corrigés), Questions flash, Tâche complexe (si prévue), Figures si besoin. Donner à chacun : le texte de sa fiche, la fiche chapitre, le plan de séquence, les extraits de sources utiles.
-7. **Agent Relecteur** → vérifie exactitude, programme, cohérence évaluation/cours/exercices, durées. Corriger avant de continuer.
+7. **Agent Relecteur** → vérifie exactitude, programme (tableau de conformité relu contre le texte officiel, `references/conformite-programme.md`), cohérence évaluation/cours/exercices, durées. Corriger avant de continuer.
 8. **Exports** :
    - **Word modifiable** pour les élèves (cours, activité, exercices) : rédiger en Markdown avec les styles de la charte, puis `python3 -I scripts/md_to_docx.py entree.md sortie.docx --niveau ... --chapitre ...` (équations natives Word).
    - **Feuille de route** (si demandée) : agent Feuille de route à partir des captures du manuel dans le Drive (`Manuels scolaires`).

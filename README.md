@@ -9,7 +9,7 @@ Tout repose sur le skill original **`agents-prof-maths.skill`**, conservé intac
 | Chemin | Rôle |
 |---|---|
 | `agents-prof-maths.skill` | Archive originale (non modifiée) |
-| `skills/agents-prof-maths/` | Skill extrait à l'identique (32 fichiers, SHA-256 dans `integrity/`) |
+| `skills/agents-prof-maths/` | Skill extrait à l'identique (33 fichiers, SHA-256 dans `integrity/`) |
 | `.claude/agents/` | 14 agents `maths-*` (fiches reprises telles quelles) + `directeur-pedagogique` |
 | `.claude/commands/mission.md` | Commande `/mission` |
 | `.claude/skills/agents-prof-maths` | Lien vers le skill, pour Claude Code |
